@@ -4286,10 +4286,11 @@ window.SnakeVibe = (function () {
   const rk = {};
   let rkErro = '';                         // motivo, se o ranking não estiver funcionando
   const vale = g => g && (g.modo === 'cpu' || g.modo === 'online');
+  const projeto = () => { try { return (CONFIG.supabaseUrl.match(/https?:\/\/([^.]+)\./) || [])[1] || '?'; } catch (e) { return '?'; } };
   function motivo(e) {
-    const t = String((e && (e.message || e.details || e.hint || e.code)) || e || '');
-    if (/PGRST202|Could not find the function|does not exist|não encontrada|schema cache/i.test(t)) return 'o banco ainda não tem as funções do Snake Vibe. Rode o arquivo SQL no Supabase.';
-    if (/PGRST205|relation .* does not exist|Could not find the table/i.test(t)) return 'a tabela snk_ranking não existe no banco. Rode o arquivo SQL no Supabase.';
+    const cod = String((e && e.code) || ''), t = String((e && (e.message || e.details || e.hint)) || e || '') + ' ' + cod;
+    if (/PGRST205|42P01|relation .* does not exist|Could not find the table/i.test(t)) return 'a tabela snk_ranking não existe neste projeto do Supabase. Rode o arquivo SQL no projeto ' + projeto() + ' [' + (cod || 'tabela') + '].';
+    if (/PGRST202|42883|Could not find the function|function .* does not exist|não encontrada/i.test(t)) return 'as funções do Snake Vibe não existem neste projeto do Supabase. Rode o arquivo SQL no projeto ' + projeto() + ' [' + (cod || 'função') + '].';
     if (/Failed to fetch|NetworkError|network/i.test(t)) return 'sem conexão com o servidor.';
     return 'erro no servidor (' + t.slice(0, 80) + ').';
   }
@@ -4497,7 +4498,7 @@ window.SnakeVibe = (function () {
     const pinta = () => { el.innerHTML = L.join('') || 'Testando...'; };
     bt.disabled = true; el.classList.remove('hidden'); pinta();
     const c = sb(), me = eu();
-    linha(!!c, c ? 'Conectado ao Supabase' : 'Sem conexão com o Supabase');
+    linha(!!c, c ? 'Conectado ao Supabase (projeto ' + esc(projeto()) + ')' : 'Sem conexão com o Supabase');
     linha(!!(me.key && me.tok), me.key ? 'Logado como ' + esc(me.nome) : 'Você não está logado');
     if (c) {
       try {

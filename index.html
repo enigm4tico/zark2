@@ -290,6 +290,7 @@ body:not([data-tela=ldv]) #section-ldv{display:none}body[data-tela=ldv] .rk-seta
 #ldv-canvas{display:block;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.45);touch-action:none;image-rendering:auto}
 #ldv-frase{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%) scale(.9);opacity:0;pointer-events:none;padding:7px 14px;border-radius:12px;background:rgba(20,12,6,.86);color:#ffd2a0;font-weight:900;font-size:13px;white-space:nowrap;transition:opacity .2s,transform .2s}
 #ldv-frase.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#ldv-frase.dica{white-space:normal;width:86%;text-align:center;font-size:12px;line-height:1.35;color:#fff3c4;border:1px solid rgba(255,138,31,.55)}
 .ldv-toque{position:absolute;left:0;right:0;bottom:6px;display:none;justify-content:space-between;padding:0 8px;pointer-events:none}
 .ldv-toque button{pointer-events:auto;width:58px;height:50px;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(20,12,6,.45);color:#fff;font-size:18px;touch-action:none;user-select:none;-webkit-user-select:none}
 .ldv-toque button.on{background:rgba(255,138,31,.6)}.ldv-toque #ldv-t-dir{margin-right:auto;margin-left:6px}
@@ -361,7 +362,41 @@ body:not([data-tela=sn2]) #section-sn2{display:none}body[data-tela=sn2] .rk-seta
 .sn2-membro{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:11px;background:rgba(255,255,255,.05);border:1px solid var(--line-hi);font-size:13px;font-weight:800}
 .sn2-membro i{width:34px;height:10px;border-radius:5px;flex-shrink:0}.sn2-membro small{margin-left:auto;font-size:10px;font-weight:900;color:#ffd23f;letter-spacing:.06em}
 .sn2-acoes{display:flex;gap:7px}.sn2-acoes .sn2-btn{flex:1}
-.sn2-tile .ic svg{width:92px;height:56px;filter:drop-shadow(0 0 8px rgba(46,249,255,.35))}#hub-grid .tile.sn2-tile .ic{transform:scale(.74)}</style></head><body><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#e09b12"/></linearGradient></defs><symbol id="trophy" viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 01-10 0V4z" fill="url(#tg)" stroke="#b07a0a" stroke-width="1.2"/><path d="M7 6H4.5v1.5A3 3 0 007.6 10.5M17 6h2.5v1.5a3 3 0 01-3.1 3" stroke="#e0a41e" stroke-width="1.5" fill="none"/><path d="M10 13.5h4l.6 3.5H9.4z" fill="#e0a41e"/><rect x="7.5" y="17" width="9" height="3" rx="1" fill="url(#tg)" stroke="#b07a0a" stroke-width="1"/></symbol></svg><div id="site-bg"></div><header id="site-top"><h1 class="st-logo"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10a5 5 0 015 5v1a4 4 0 01-7.2 2.4L13.5 14h-3l-1.3 1.4A4 4 0 012 13v-1a5 5 0 015-5zm1 3v1.5H6.5v1.5H8v1.5h1.5V13H11v-1.5H9.5V10H8zm7.5 1.2a1 1 0 100 2 1 1 0 000-2zm2.3-1.6a1 1 0 100 2 1 1 0 000-2z"/></svg></span>RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h1><div class="st-pills"><button type="button" class="st-pill ev" onclick="Site.ir('flappy')" title="Evento valendo: Flappy DJ"><i></i><span>EVENTO</span><span class="rotulo">· Flappy DJ</span></button> </div></header><div id="frame"><main><aside id="site-info"><span class="si-kicker"><i></i>AO VIVO AGORA</span><h1>Jogue, dispute e <span class="brand-prism">suba no ranking</span></h1><p>Entre com seu nome e um PIN de 4 dígitos. Os rankings atualizam na hora, aqui e no xat.</p><div class="si-card ev" onclick="Site.ir('flappy')"><div class="si-ic" style="color:#ffd24d"><svg><use href="#trophy"/></svg></div><div class="si-txt"><span class="si-tag"><i></i>EVENTO</span><b>Flappy DJ</b><small id="si-lider">Ninguém pontuou ainda</small></div></div><div class="si-card" onclick="Site.ir('snk')"><div class="si-ic"><svg viewBox="0 0 24 24" style="width:30px;height:30px"><circle cx="12" cy="12" r="10" fill="#5fd13a" stroke="#1f7a2a" stroke-width="1.5"/><circle cx="8.6" cy="10" r="2.6" fill="#fff"/><circle cx="15.4" cy="10" r="2.6" fill="#fff"/><circle cx="9.1" cy="10.4" r="1.2" fill="#111"/><circle cx="15.9" cy="10.4" r="1.2" fill="#111"/><path d="M12 16.5v3m0 0l-1.6 1.6M12 19.5l1.6 1.6" stroke="#e11d48" stroke-width="1.4" stroke-linecap="round"/></svg></div><div class="si-txt"><b>Snake Vibe</b><small id="si-snk">Cobras e escadas · máquina ou sala online</small></div></div><div class="si-jogos"><span>Flappy DJ</span><span>RAV Devil</span><span>Snake 2</span><span>UNO</span><span>Sinuca</span><span>Bomber Blast</span><span>Snake Vibe</span></div><div class="si-sync"><span class="live-dot on"></span>Sincronizado ao vivo com o xat</div></aside><aside id="left-panel"><div id="left-inner"><section id="launcher" class="panel prism sheen"><div id="la-faces"></div><h2 class="rav-logo">RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h2><p>Entre e escolha seu jogo</p><form id="la-login" autocomplete="off" onsubmit="event.preventDefault(); App.entrar();"><label class="la-field" id="f-nome"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg> <input id="in-nome" maxlength="16" placeholder="Seu nome" spellcheck="false" autocomplete="off"></label><div class="la-field" id="f-pin"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> <span>Senha</span><div class="pin" id="pin"><input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 1"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 2"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 3"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 4"></div></div><button type="submit" class="play-btn" id="btn-entrar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> <span>ENTRAR</span></button> <small class="la-hint">Primeira vez? Escolha um nome e uma senha de 4 dígitos para criar sua conta.</small></form><div id="la-user" class="hidden"><div class="la-hello"><span class="av" id="la-av"></span><div><span>Olá,</span><b id="la-nome"></b><small id="la-best"></small></div></div><button type="button" class="play-btn" onclick="App.openGame()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> JOGAR</button> <button type="button" class="la-sair" onclick="App.sair()">Não é você? Sair</button></div><div id="la-msg"></div><div id="la-foot"><div id="la-record"></div><button type="button" class="admin-link" onclick="App.abrirAdmin()">admin</button></div></section><section id="section-hub" class="panel prism sheen"><div class="panel-head"><h2 class="rav-logo" style="font-size:24px">RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h2><button type="button" class="la-sair" onclick="App.sair()">Sair</button></div><div class="hub-body"><div class="hub-user"><button type="button" class="av" id="hub-av" title="Trocar foto do perfil" onclick="Perfil.abrir()"></button><div class="info"><span>Olá,</span><b id="hub-nome"></b><div class="hub-chips"><span class="hub-chip" id="hub-fl" title="Recorde no Flappy DJ"></span><span class="hub-chip c21" id="hub-21" title="Sua fase no RAV Devil"></span></div></div></div><div id="hub-grid"><button type="button" class="tile evento" onclick="App.openGame()" title="Evento acontecendo: este jogo está valendo!"><span class="tag evento"><i></i>EVENTO</span> <span class="ic tile-faces" id="tile-faces"></span> <b>Flappy DJ</b><small id="tile-fl-sub">Voe com seu DJ</small></button> <button type="button" class="tile ldv-tile" onclick="RavDevil.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="ldv-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><rect x="8" y="44" width="84" height="12" fill="#2b2118"/><rect x="8" y="44" width="84" height="3" fill="#ff8a1f"/><path d="M50 44l5-9 5 9z" fill="#2b2118"/><g transform="translate(22 22)"><rect y="4" width="18" height="18" rx="4" fill="#ff8a1f"/><path d="M1 4l3-6 3 6zM11 4l3-6 3 6z" fill="#ff8a1f"/><rect x="8" y="9" width="3" height="4" fill="#fff"/><rect x="13" y="9" width="3" height="4" fill="#fff"/></g><g transform="translate(70 14)"><rect x="-2" y="-2" width="18" height="32" fill="#2b2118"/><rect x="1" y="1" width="12" height="27" fill="#ffb347"/></g></svg></span> <b>RAV Devil</b><small id="tile-21-sub">100 fases · nada é o que parece</small></button> <button type="button" class="tile sn2-tile" onclick="Snake2.abrir()"><span class="tag">NOVO</span><span class="ic"><span id="tile-mem-ic" hidden></span><svg class="sn2-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><path d="M12 44 C28 14 44 52 60 28 S84 20 88 18" stroke="#3b5bff" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M12 44 C28 14 44 52 60 28 S84 20 88 18" stroke="#2ef9ff" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="88" cy="18" r="8" fill="#2ef9ff"/><circle cx="90" cy="15" r="2.6" fill="#fff"/><circle cx="91" cy="15.5" r="1.2" fill="#111"/><g fill="#ffd23f"><circle cx="30" cy="12" r="2.4"/><circle cx="74" cy="44" r="2.4"/></g><circle cx="48" cy="50" r="2.4" fill="#ff3df2"/><circle cx="20" cy="22" r="2" fill="#39ff88"/></svg></span> <b>Snake 2</b><small id="tile-mem-sub">Cresça na arena com 40 cobras</small></button> <button type="button" class="tile uno-tile" onclick="Uno.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="uno-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><g transform="translate(30 32) rotate(-18)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#e8344e" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><circle r="5.2" fill="#fff"/><text y="2.6" font-size="7.5" font-weight="900" text-anchor="middle" fill="#e8344e" font-family="Poppins,system-ui,sans-serif">7</text></g><g transform="translate(50 29)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#f5bd1f" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><circle r="5.2" fill="#fff"/><text y="2.6" font-size="6.5" font-weight="900" text-anchor="middle" fill="#c58a00" font-family="Poppins,system-ui,sans-serif">+2</text></g><g transform="translate(70 32) rotate(18)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#17171d" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><path d="M0 0L0-5.2A5.2 5.2 0 0 1 5.2 0Z" fill="#e8344e"/><path d="M0 0L5.2 0A5.2 5.2 0 0 1 0 5.2Z" fill="#2f7fe8"/><path d="M0 0L0 5.2A5.2 5.2 0 0 1-5.2 0Z" fill="#22b35e"/><path d="M0 0L-5.2 0A5.2 5.2 0 0 1 0-5.2Z" fill="#f5bd1f"/></g></svg></span><b>UNO</b><small id="tile-uno-sub">Máquina ou sala até 4</small></button> <button type="button" class="tile snk-tile" onclick="SnakeVibe.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="snk-tile-ic" viewBox="0 0 100 56" aria-hidden="true"><g><rect x="6" y="2" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="28" y="2" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="50" y="2" width="20" height="16" rx="4" fill="#ff6161"/><rect x="72" y="2" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="6" y="20" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="28" y="20" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="50" y="20" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="72" y="20" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="6" y="38" width="20" height="16" rx="4" fill="#5e9f48"/><rect x="28" y="38" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="50" y="38" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="72" y="38" width="20" height="16" rx="4" fill="#a8dc66"/></g><g transform="translate(14 44) rotate(-62)"><rect x="0" y="-5" width="44" height="2.6" rx="1.3" fill="#2563eb"/><rect x="0" y="3" width="44" height="2.6" rx="1.3" fill="#2563eb"/><g fill="#93c5fd"><rect x="5" y="-3" width="2.2" height="7"/><rect x="14" y="-3" width="2.2" height="7"/><rect x="23" y="-3" width="2.2" height="7"/><rect x="32" y="-3" width="2.2" height="7"/></g></g><path d="M60 10 C78 18 56 30 76 44 S90 50 92 52" stroke="#5b21b6" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M60 10 C78 18 56 30 76 44 S90 50 92 52" stroke="#9b5cf6" stroke-width="4.5" fill="none" stroke-linecap="round"/><ellipse cx="59" cy="10" rx="6" ry="5" fill="#9b5cf6" stroke="#5b21b6" stroke-width="1.4"/><circle cx="57" cy="8.5" r="1.7" fill="#fff"/><circle cx="61" cy="8.5" r="1.7" fill="#fff"/><circle cx="57.3" cy="8.8" r=".8" fill="#111"/><circle cx="61.3" cy="8.8" r=".8" fill="#111"/></svg></span><b>Snake Vibe</b><small id="tile-snk-sub">Máquina, sala online ou local</small></button> <button type="button" class="tile" onclick="Sinuca.abrir()"><span class="ic"><svg viewBox="0 0 64 44" style="width:70px;height:48px;overflow:visible"><defs><radialGradient id="sinbh" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs><circle cx="20" cy="26" r="13" fill="#f6c500"/><circle cx="20" cy="26" r="5.6" fill="#fff"/><text x="20" y="28.6" font-size="7.5" font-weight="900" text-anchor="middle" fill="#111">1</text><circle cx="20" cy="26" r="13" fill="url(#sinbh)"/><circle cx="43" cy="20" r="15" fill="#111114"/><circle cx="43" cy="20" r="6.4" fill="#fff"/><text x="43" y="23" font-size="8.5" font-weight="900" text-anchor="middle" fill="#111">8</text><circle cx="43" cy="20" r="15" fill="url(#sinbh)"/></svg></span> <b>Sinuca</b><small id="tile-sin-sub">Online ou contra o CPU</small></button><button type="button" class="tile wide bmb-tile" onclick="Bomber.abrir()"><span class="tag novo">NOVO</span><span class="ic bmb-tile-ic" id="bmb-tile-ic"><i class="bmb-tb"></i></span><span class="tx"><b>Bomber Blast</b><small id="tile-bmb-sub">Máquina ou sala com até 4</small></span></button></div><div id="hub-msg"></div><div class="hub-foot"><span></span><button type="button" class="admin-link" onclick="App.abrirAdmin()">admin</button><span></span></div></div><div id="pf-editor" class="pf-over hidden" role="dialog" aria-label="Rosto do perfil"><div class="pf-top"><b>Seu rosto</b><button type="button" class="x-btn" title="Fechar" onclick="Perfil.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="pf-prev" id="pf-prev"></div><small class="pf-tipo" id="pf-tipo"></small><div class="pf-sub">ESCOLHA UM ROSTO</div><div class="pf-grade" id="pf-grade"></div><button type="button" class="pf-btn" id="pf-auto" onclick="Perfil.automatico()">✨ Usar rosto automático</button><div class="pf-msg" id="pf-msg"></div><small class="pf-nota">O rosto escolhido aparece no seu perfil, no Bomber Blast e no Snake Vibe, para todos os jogadores.</small></div></section><section id="section-21" class="panel prism sheen"><div class="panel-head"><h2><span class="mini-carta" style="position:relative;width:24px;height:32px;font-size:11px;border-radius:5px">21<i style="font-size:11px">♠</i></span>21</h2><div class="head-right"><span class="badge prism" id="r21-badge">♠ 0 vitórias</span> <button type="button" class="x-btn" id="r21-x" title="Voltar" onclick="App.fechar21()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="r21-body"><div id="toast21"></div><div class="r21-regras"><b>Como jogar</b>Você começa com 1 carta e pede mais: elas vão somando. <em>Só ganha com 21 exato!</em> Passou de 21 ou desistiu antes: perdeu.</div><div class="r21-placar"><div class="r21-num" id="r21-num"><small>TOTAL</small><span id="r21-total">0</span><i>/ 21</i></div><div class="r21-meta"><div class="r21-barra"><i id="r21-barra"></i></div><small id="r21-falta"></small></div></div><div class="r21-cartas grande" id="r21-cartas"></div><div class="r21-centro"><div id="r21-info"></div></div><div class="r21-acoes" id="r21-acoes"></div><div class="r21-stats" id="r21-stats"></div></div></section><section id="section-mem" class="panel prism sheen"><div class="panel-head"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:24px;height:24px"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Memória</h2><div class="head-right"><span class="badge prism" id="mem-badge">8 níveis</span> <button type="button" class="x-btn" title="Voltar" onclick="App.fecharMem()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="mem-body"><div id="toastm"></div><div id="mem-intro" class="mem-tela"><div class="mem-capa" id="mem-capa"></div><h3>Jogo da Memória</h3><p>São <b>8 níveis</b>: começa com <b>2 rostos</b> (4 cartas) e termina com <b>9 rostos</b> (18 cartas). Vire duas cartas: se forem iguais, ficam abertas; se não, desviram sozinhas.</p><p class="mem-destaque">O relógio corre do 1º ao 8º nível. Termine com o <b>menor tempo</b>!</p><div class="mem-melhor" id="mem-melhor"></div><button type="button" class="play-btn" id="mem-btn" onclick="App.memComecar()" style="height:58px;font-size:22px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> <span>COMEÇAR</span></button></div><div id="mem-jogo" class="mem-tela hidden"><div class="mem-topo"><div><small>NÍVEL</small><b id="mem-nivel">1/8</b></div><div><small>PARES</small><b id="mem-pares">0/2</b></div><div><small>TEMPO</small><b id="mem-tempo">0:00.0</b></div></div><div class="mem-niveis" id="mem-niveis"></div><div id="mem-grid"></div><div class="mem-aviso hidden" id="mem-aviso"></div></div><div id="mem-fim" class="mem-tela hidden"><h3>Você terminou os 8 níveis!</h3><span id="mem-recorde" class="hidden">NOVO RECORDE!</span><div class="over-card" style="width:270px"><div><small>Seu tempo</small><b id="mem-fim-tempo">0:00.0</b></div><div><small>Melhor</small><b class="gold" id="mem-fim-melhor">0:00.0</b></div></div><p id="mem-fim-pos"></p><div class="over-btns"><button type="button" class="gbtn gbtn-main" onclick="App.memComecar()">Jogar de novo</button> <button type="button" class="gbtn gbtn-ghost" onclick="App.memIntro()">Início</button></div></div></div></section><section id="section-uno" class="panel prism sheen"><div class="panel-head"><h2><span class="uno-logo" aria-hidden="true"><i></i><i></i><i></i></span><span class="uno-nome">UNO</span></h2><div class="head-right"><button type="button" class="uno-mini-btn" id="uno-som" title="Som" onclick="Uno.som()">🔊</button><span class="badge prism" id="uno-badge" title="Vitórias no ranking">🏆 0</span><button type="button" class="x-btn" title="Voltar" onclick="Uno.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="uno-body"><div id="uno-toast"></div>
+.sn2-tile .ic svg{width:92px;height:56px;filter:drop-shadow(0 0 8px rgba(46,249,255,.35))}#hub-grid .tile.sn2-tile .ic{transform:scale(.74)}#adm-abas{flex-wrap:wrap}
+#adm-abas button{flex:1 1 30%;min-width:0;padding:0 4px;white-space:nowrap;font-size:12px;height:28px}
+.rav-adm{overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.rav-adm-card{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.035)}
+.rav-adm-card>b{font-size:15px;font-weight:900;color:#fff}
+.rav-adm-card p{margin:0;font-size:12px;line-height:1.45;color:var(--txt-soft,#c9c9d6)}
+.rav-adm-card p b{color:#fff}
+#rav-ev-jogo{height:40px;border-radius:10px;padding:0 10px;font-family:inherit;font-weight:800;font-size:14px;color:#fff;background:rgba(0,0,0,.35);border:1px solid var(--line)}
+#rav-ev-jogo option{color:#111}
+#rav-ev-salvar{height:40px}
+.rav-ev-selo{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:900;letter-spacing:.06em;padding:2px 6px;border-radius:6px;color:#fff;background:#e11d48;box-shadow:0 0 8px rgba(225,29,72,.6);vertical-align:middle}
+.rav-ev-selo i{width:6px;height:6px;border-radius:50%;background:#fff;animation:livePulse 1.2s ease-in-out infinite}
+.rav-reset-grade{display:grid;grid-template-columns:1fr;gap:6px}
+.rav-reset-grade .adm-danger{width:100%;min-width:0;justify-content:flex-start;height:36px}
+.rav-reset-grade .adm-danger span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rav-adm-msg{min-height:16px;font-size:12px;font-weight:700;color:var(--txt-soft,#c9c9d6)}
+.rav-adm-msg.ok{color:#4ade80}.rav-adm-msg.err{color:#ff6b81}
+.rav-est-topo{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;font-weight:800;color:var(--txt-soft,#c9c9d6)}
+.rav-est-topo .adm-ghost{height:30px;padding:0 12px;width:auto}
+.rav-est-totais{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rav-est-totais div{display:flex;flex-direction:column;align-items:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.rav-est-totais b{font-size:17px;font-weight:900;color:#fff}
+.rav-est-totais small{font-size:9.5px;font-weight:800;color:var(--txt-muted,#9a9aab);text-align:center}
+.rav-est-lista{display:flex;flex-direction:column;gap:6px}
+.rav-est-jogo{padding:9px 10px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:5px}
+.rav-est-jogo.ev{border-color:rgba(255,90,122,.55);background:linear-gradient(160deg,rgba(225,29,72,.14),rgba(255,255,255,.02))}
+.rav-est-cab{display:flex;align-items:center;gap:6px}
+.rav-est-cab b{font-size:13.5px;font-weight:900;color:#fff;flex:1}
+.rav-est-cab em{font-style:normal;font-size:10px;color:var(--txt-muted,#9a9aab)}
+.rav-est-barra{height:5px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.rav-est-barra i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#7c5cff,#38bdf8)}
+.rav-est-nums{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:11px;color:var(--txt-soft,#c9c9d6)}
+.rav-est-nums b{color:#fff}
+.rav-est-lider{font-size:11.5px;font-weight:700;color:#ffd24d}
+</style></head><body><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#e09b12"/></linearGradient></defs><symbol id="trophy" viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 01-10 0V4z" fill="url(#tg)" stroke="#b07a0a" stroke-width="1.2"/><path d="M7 6H4.5v1.5A3 3 0 007.6 10.5M17 6h2.5v1.5a3 3 0 01-3.1 3" stroke="#e0a41e" stroke-width="1.5" fill="none"/><path d="M10 13.5h4l.6 3.5H9.4z" fill="#e0a41e"/><rect x="7.5" y="17" width="9" height="3" rx="1" fill="url(#tg)" stroke="#b07a0a" stroke-width="1"/></symbol></svg><div id="site-bg"></div><header id="site-top"><h1 class="st-logo"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10a5 5 0 015 5v1a4 4 0 01-7.2 2.4L13.5 14h-3l-1.3 1.4A4 4 0 012 13v-1a5 5 0 015-5zm1 3v1.5H6.5v1.5H8v1.5h1.5V13H11v-1.5H9.5V10H8zm7.5 1.2a1 1 0 100 2 1 1 0 000-2zm2.3-1.6a1 1 0 100 2 1 1 0 000-2z"/></svg></span>RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h1><div class="st-pills"><button type="button" class="st-pill ev" onclick="Site.ir('flappy')" title="Evento valendo: Flappy DJ"><i></i><span>EVENTO</span><span class="rotulo">· Flappy DJ</span></button> </div></header><div id="frame"><main><aside id="site-info"><span class="si-kicker"><i></i>AO VIVO AGORA</span><h1>Jogue, dispute e <span class="brand-prism">suba no ranking</span></h1><p>Entre com seu nome e um PIN de 4 dígitos. Os rankings atualizam na hora, aqui e no xat.</p><div class="si-card ev" onclick="Site.ir('flappy')"><div class="si-ic" style="color:#ffd24d"><svg><use href="#trophy"/></svg></div><div class="si-txt"><span class="si-tag"><i></i>EVENTO</span><b>Flappy DJ</b><small id="si-lider">Ninguém pontuou ainda</small></div></div><div class="si-card" onclick="Site.ir('snk')"><div class="si-ic"><svg viewBox="0 0 24 24" style="width:30px;height:30px"><circle cx="12" cy="12" r="10" fill="#5fd13a" stroke="#1f7a2a" stroke-width="1.5"/><circle cx="8.6" cy="10" r="2.6" fill="#fff"/><circle cx="15.4" cy="10" r="2.6" fill="#fff"/><circle cx="9.1" cy="10.4" r="1.2" fill="#111"/><circle cx="15.9" cy="10.4" r="1.2" fill="#111"/><path d="M12 16.5v3m0 0l-1.6 1.6M12 19.5l1.6 1.6" stroke="#e11d48" stroke-width="1.4" stroke-linecap="round"/></svg></div><div class="si-txt"><b>Snake Vibe</b><small id="si-snk">Cobras e escadas · máquina ou sala online</small></div></div><div class="si-jogos"><span>Flappy DJ</span><span>RAV Devil</span><span>Snake 2</span><span>UNO</span><span>Sinuca</span><span>Bomber Blast</span><span>Snake Vibe</span></div><div class="si-sync"><span class="live-dot on"></span>Sincronizado ao vivo com o xat</div></aside><aside id="left-panel"><div id="left-inner"><section id="launcher" class="panel prism sheen"><div id="la-faces"></div><h2 class="rav-logo">RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h2><p>Entre e escolha seu jogo</p><form id="la-login" autocomplete="off" onsubmit="event.preventDefault(); App.entrar();"><label class="la-field" id="f-nome"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg> <input id="in-nome" maxlength="16" placeholder="Seu nome" spellcheck="false" autocomplete="off"></label><div class="la-field" id="f-pin"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> <span>Senha</span><div class="pin" id="pin"><input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 1"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 2"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 3"> <input type="password" inputmode="numeric" maxlength="1" aria-label="Dígito 4"></div></div><button type="submit" class="play-btn" id="btn-entrar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> <span>ENTRAR</span></button> <small class="la-hint">Primeira vez? Escolha um nome e uma senha de 4 dígitos para criar sua conta.</small></form><div id="la-user" class="hidden"><div class="la-hello"><span class="av" id="la-av"></span><div><span>Olá,</span><b id="la-nome"></b><small id="la-best"></small></div></div><button type="button" class="play-btn" onclick="App.openGame()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> JOGAR</button> <button type="button" class="la-sair" onclick="App.sair()">Não é você? Sair</button></div><div id="la-msg"></div><div id="la-foot"><div id="la-record"></div><button type="button" class="admin-link" onclick="App.abrirAdmin()">admin</button></div></section><section id="section-hub" class="panel prism sheen"><div class="panel-head"><h2 class="rav-logo" style="font-size:24px">RAV<span class="dot">.</span><span class="brand-prism">GAMES</span></h2><button type="button" class="la-sair" onclick="App.sair()">Sair</button></div><div class="hub-body"><div class="hub-user"><button type="button" class="av" id="hub-av" title="Trocar foto do perfil" onclick="Perfil.abrir()"></button><div class="info"><span>Olá,</span><b id="hub-nome"></b><div class="hub-chips"><span class="hub-chip" id="hub-fl" title="Recorde no Flappy DJ"></span><span class="hub-chip c21" id="hub-21" title="Sua fase no RAV Devil"></span></div></div></div><div id="hub-grid"><button type="button" class="tile evento" onclick="App.openGame()" title="Evento acontecendo: este jogo está valendo!"><span class="tag evento"><i></i>EVENTO</span> <span class="ic tile-faces" id="tile-faces"></span> <b>Flappy DJ</b><small id="tile-fl-sub">Voe com seu DJ</small></button> <button type="button" class="tile ldv-tile" onclick="RavDevil.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="ldv-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><rect x="8" y="44" width="84" height="12" fill="#2b2118"/><rect x="8" y="44" width="84" height="3" fill="#ff8a1f"/><path d="M50 44l5-9 5 9z" fill="#2b2118"/><g transform="translate(22 22)"><rect y="4" width="18" height="18" rx="4" fill="#ff8a1f"/><path d="M1 4l3-6 3 6zM11 4l3-6 3 6z" fill="#ff8a1f"/><rect x="8" y="9" width="3" height="4" fill="#fff"/><rect x="13" y="9" width="3" height="4" fill="#fff"/></g><g transform="translate(70 14)"><rect x="-2" y="-2" width="18" height="32" fill="#2b2118"/><rect x="1" y="1" width="12" height="27" fill="#ffb347"/></g></svg></span> <b>RAV Devil</b><small id="tile-21-sub">100 fases · nada é o que parece</small></button> <button type="button" class="tile sn2-tile" onclick="Snake2.abrir()"><span class="tag">NOVO</span><span class="ic"><span id="tile-mem-ic" hidden></span><svg class="sn2-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><path d="M12 44 C28 14 44 52 60 28 S84 20 88 18" stroke="#3b5bff" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M12 44 C28 14 44 52 60 28 S84 20 88 18" stroke="#2ef9ff" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="88" cy="18" r="8" fill="#2ef9ff"/><circle cx="90" cy="15" r="2.6" fill="#fff"/><circle cx="91" cy="15.5" r="1.2" fill="#111"/><g fill="#ffd23f"><circle cx="30" cy="12" r="2.4"/><circle cx="74" cy="44" r="2.4"/></g><circle cx="48" cy="50" r="2.4" fill="#ff3df2"/><circle cx="20" cy="22" r="2" fill="#39ff88"/></svg></span> <b>Snake 2</b><small id="tile-mem-sub">Cresça na arena com 40 cobras</small></button> <button type="button" class="tile uno-tile" onclick="Uno.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="uno-tile-ic" viewBox="0 0 100 60" aria-hidden="true"><g transform="translate(30 32) rotate(-18)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#e8344e" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><circle r="5.2" fill="#fff"/><text y="2.6" font-size="7.5" font-weight="900" text-anchor="middle" fill="#e8344e" font-family="Poppins,system-ui,sans-serif">7</text></g><g transform="translate(50 29)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#f5bd1f" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><circle r="5.2" fill="#fff"/><text y="2.6" font-size="6.5" font-weight="900" text-anchor="middle" fill="#c58a00" font-family="Poppins,system-ui,sans-serif">+2</text></g><g transform="translate(70 32) rotate(18)"><rect x="-14" y="-21" width="28" height="42" rx="5" fill="#17171d" stroke="#fff" stroke-width="2.2"/><circle r="9.5" fill="#1b1b22" stroke="#fff" stroke-width="1.2"/><path d="M0 0L0-5.2A5.2 5.2 0 0 1 5.2 0Z" fill="#e8344e"/><path d="M0 0L5.2 0A5.2 5.2 0 0 1 0 5.2Z" fill="#2f7fe8"/><path d="M0 0L0 5.2A5.2 5.2 0 0 1-5.2 0Z" fill="#22b35e"/><path d="M0 0L-5.2 0A5.2 5.2 0 0 1 0-5.2Z" fill="#f5bd1f"/></g></svg></span><b>UNO</b><small id="tile-uno-sub">Máquina ou sala até 4</small></button> <button type="button" class="tile snk-tile" onclick="SnakeVibe.abrir()"><span class="tag">NOVO</span><span class="ic"><svg class="snk-tile-ic" viewBox="0 0 100 56" aria-hidden="true"><g><rect x="6" y="2" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="28" y="2" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="50" y="2" width="20" height="16" rx="4" fill="#ff6161"/><rect x="72" y="2" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="6" y="20" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="28" y="20" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="50" y="20" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="72" y="20" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="6" y="38" width="20" height="16" rx="4" fill="#5e9f48"/><rect x="28" y="38" width="20" height="16" rx="4" fill="#a8dc66"/><rect x="50" y="38" width="20" height="16" rx="4" fill="#93cf4f"/><rect x="72" y="38" width="20" height="16" rx="4" fill="#a8dc66"/></g><g transform="translate(14 44) rotate(-62)"><rect x="0" y="-5" width="44" height="2.6" rx="1.3" fill="#2563eb"/><rect x="0" y="3" width="44" height="2.6" rx="1.3" fill="#2563eb"/><g fill="#93c5fd"><rect x="5" y="-3" width="2.2" height="7"/><rect x="14" y="-3" width="2.2" height="7"/><rect x="23" y="-3" width="2.2" height="7"/><rect x="32" y="-3" width="2.2" height="7"/></g></g><path d="M60 10 C78 18 56 30 76 44 S90 50 92 52" stroke="#5b21b6" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M60 10 C78 18 56 30 76 44 S90 50 92 52" stroke="#9b5cf6" stroke-width="4.5" fill="none" stroke-linecap="round"/><ellipse cx="59" cy="10" rx="6" ry="5" fill="#9b5cf6" stroke="#5b21b6" stroke-width="1.4"/><circle cx="57" cy="8.5" r="1.7" fill="#fff"/><circle cx="61" cy="8.5" r="1.7" fill="#fff"/><circle cx="57.3" cy="8.8" r=".8" fill="#111"/><circle cx="61.3" cy="8.8" r=".8" fill="#111"/></svg></span><b>Snake Vibe</b><small id="tile-snk-sub">Máquina, sala online ou local</small></button> <button type="button" class="tile" onclick="Sinuca.abrir()"><span class="ic"><svg viewBox="0 0 64 44" style="width:70px;height:48px;overflow:visible"><defs><radialGradient id="sinbh" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs><circle cx="20" cy="26" r="13" fill="#f6c500"/><circle cx="20" cy="26" r="5.6" fill="#fff"/><text x="20" y="28.6" font-size="7.5" font-weight="900" text-anchor="middle" fill="#111">1</text><circle cx="20" cy="26" r="13" fill="url(#sinbh)"/><circle cx="43" cy="20" r="15" fill="#111114"/><circle cx="43" cy="20" r="6.4" fill="#fff"/><text x="43" y="23" font-size="8.5" font-weight="900" text-anchor="middle" fill="#111">8</text><circle cx="43" cy="20" r="15" fill="url(#sinbh)"/></svg></span> <b>Sinuca</b><small id="tile-sin-sub">Online ou contra o CPU</small></button><button type="button" class="tile wide bmb-tile" onclick="Bomber.abrir()"><span class="tag novo">NOVO</span><span class="ic bmb-tile-ic" id="bmb-tile-ic"><i class="bmb-tb"></i></span><span class="tx"><b>Bomber Blast</b><small id="tile-bmb-sub">Máquina ou sala com até 4</small></span></button></div><div id="hub-msg"></div><div class="hub-foot"><span></span><button type="button" class="admin-link" onclick="App.abrirAdmin()">admin</button><span></span></div></div><div id="pf-editor" class="pf-over hidden" role="dialog" aria-label="Rosto do perfil"><div class="pf-top"><b>Seu rosto</b><button type="button" class="x-btn" title="Fechar" onclick="Perfil.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="pf-prev" id="pf-prev"></div><small class="pf-tipo" id="pf-tipo"></small><div class="pf-sub">ESCOLHA UM ROSTO</div><div class="pf-grade" id="pf-grade"></div><button type="button" class="pf-btn" id="pf-auto" onclick="Perfil.automatico()">✨ Usar rosto automático</button><div class="pf-msg" id="pf-msg"></div><small class="pf-nota">O rosto escolhido aparece no seu perfil, no Bomber Blast e no Snake Vibe, para todos os jogadores.</small></div></section><section id="section-21" class="panel prism sheen"><div class="panel-head"><h2><span class="mini-carta" style="position:relative;width:24px;height:32px;font-size:11px;border-radius:5px">21<i style="font-size:11px">♠</i></span>21</h2><div class="head-right"><span class="badge prism" id="r21-badge">♠ 0 vitórias</span> <button type="button" class="x-btn" id="r21-x" title="Voltar" onclick="App.fechar21()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="r21-body"><div id="toast21"></div><div class="r21-regras"><b>Como jogar</b>Você começa com 1 carta e pede mais: elas vão somando. <em>Só ganha com 21 exato!</em> Passou de 21 ou desistiu antes: perdeu.</div><div class="r21-placar"><div class="r21-num" id="r21-num"><small>TOTAL</small><span id="r21-total">0</span><i>/ 21</i></div><div class="r21-meta"><div class="r21-barra"><i id="r21-barra"></i></div><small id="r21-falta"></small></div></div><div class="r21-cartas grande" id="r21-cartas"></div><div class="r21-centro"><div id="r21-info"></div></div><div class="r21-acoes" id="r21-acoes"></div><div class="r21-stats" id="r21-stats"></div></div></section><section id="section-mem" class="panel prism sheen"><div class="panel-head"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:24px;height:24px"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Memória</h2><div class="head-right"><span class="badge prism" id="mem-badge">8 níveis</span> <button type="button" class="x-btn" title="Voltar" onclick="App.fecharMem()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="mem-body"><div id="toastm"></div><div id="mem-intro" class="mem-tela"><div class="mem-capa" id="mem-capa"></div><h3>Jogo da Memória</h3><p>São <b>8 níveis</b>: começa com <b>2 rostos</b> (4 cartas) e termina com <b>9 rostos</b> (18 cartas). Vire duas cartas: se forem iguais, ficam abertas; se não, desviram sozinhas.</p><p class="mem-destaque">O relógio corre do 1º ao 8º nível. Termine com o <b>menor tempo</b>!</p><div class="mem-melhor" id="mem-melhor"></div><button type="button" class="play-btn" id="mem-btn" onclick="App.memComecar()" style="height:58px;font-size:22px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg> <span>COMEÇAR</span></button></div><div id="mem-jogo" class="mem-tela hidden"><div class="mem-topo"><div><small>NÍVEL</small><b id="mem-nivel">1/8</b></div><div><small>PARES</small><b id="mem-pares">0/2</b></div><div><small>TEMPO</small><b id="mem-tempo">0:00.0</b></div></div><div class="mem-niveis" id="mem-niveis"></div><div id="mem-grid"></div><div class="mem-aviso hidden" id="mem-aviso"></div></div><div id="mem-fim" class="mem-tela hidden"><h3>Você terminou os 8 níveis!</h3><span id="mem-recorde" class="hidden">NOVO RECORDE!</span><div class="over-card" style="width:270px"><div><small>Seu tempo</small><b id="mem-fim-tempo">0:00.0</b></div><div><small>Melhor</small><b class="gold" id="mem-fim-melhor">0:00.0</b></div></div><p id="mem-fim-pos"></p><div class="over-btns"><button type="button" class="gbtn gbtn-main" onclick="App.memComecar()">Jogar de novo</button> <button type="button" class="gbtn gbtn-ghost" onclick="App.memIntro()">Início</button></div></div></div></section><section id="section-uno" class="panel prism sheen"><div class="panel-head"><h2><span class="uno-logo" aria-hidden="true"><i></i><i></i><i></i></span><span class="uno-nome">UNO</span></h2><div class="head-right"><button type="button" class="uno-mini-btn" id="uno-som" title="Som" onclick="Uno.som()">🔊</button><span class="badge prism" id="uno-badge" title="Vitórias no ranking">🏆 0</span><button type="button" class="x-btn" title="Voltar" onclick="Uno.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="uno-body"><div id="uno-toast"></div>
 
 <div id="uno-menu" class="uno-tela"><div class="uno-hero"><div class="uno-hero-cartas" id="uno-hero-cartas"></div><div class="uno-hero-faces" id="uno-hero-faces"></div><div class="uno-titulo"><small>O CLÁSSICO DAS CARTAS</small>UNO</div></div><button type="button" class="uno-btn ouro uno-grande" onclick="Uno.ir('cpu')">▶ CONTRA A MÁQUINA</button><button type="button" class="uno-btn uno-online" onclick="Uno.ir('salas')"><b>🌐 SALA ONLINE</b><small>Crie uma sala e jogue com até 4 pessoas</small></button><button type="button" class="uno-btn ghost uno-continuar hidden" id="uno-continuar" onclick="Uno.continuar()"><b>CONTINUAR PARTIDA</b><small>sua partida contra a máquina está esperando</small></button><div class="uno-acoes"><button type="button" class="uno-btn ghost" onclick="Uno.ir('regras')">📜 REGRAS</button></div><div class="uno-stats" id="uno-stats"></div></div>
 
@@ -7334,23 +7369,29 @@ window.AdmIps = (function () {
       if (solidosEm(e, p.x, p.y, PW, PH).length) return morrer(e, 'prensado');
     }
 
-    // eixo X
+    // eixo X (o sentido é decidido uma vez só: encostar em dois blocos não pode jogar para o outro lado)
     p.x += p.vx * DT;
-    for (const s of solidosEm(e, p.x, p.y, PW, PH)) {
-      if (p.vx > 0) p.x = s.x - PW; else if (p.vx < 0) p.x = s.x + s.w;
-      else p.x = (p.x + PW / 2 < s.x + s.w / 2) ? s.x - PW : s.x + s.w;
-      p.vx = 0;
+    const solX = solidosEm(e, p.x, p.y, PW, PH);
+    if (solX.length) {
+      const vx = p.vx, cx = p.x + PW / 2;
+      let nx = p.x;
+      if (vx > 0) nx = Math.min(...solX.map(s => s.x - PW));
+      else if (vx < 0) nx = Math.max(...solX.map(s => s.x + s.w));
+      else { const s = solX[0]; nx = (cx < s.x + s.w / 2) ? s.x - PW : s.x + s.w; }
+      p.x = nx; p.vx = 0;
     }
-    // eixo Y
+    // eixo Y (idem: pisar em dois blocos do chão ao mesmo tempo não pode atravessar o chão)
     const eraChao = p.chao;
     p.y += p.vy * DT;
     p.chao = false;
-    for (const s of solidosEm(e, p.x, p.y, PW, PH)) {
-      if (p.vy * p.g > 0) { // caindo no sentido da gravidade: pousa
-        if (p.g > 0) p.y = s.y - PH; else p.y = s.y + s.h;
+    const solY = solidosEm(e, p.x, p.y, PW, PH);
+    if (solY.length) {
+      if (p.vy * p.g > 0) { // caindo no sentido da gravidade: pousa no bloco mais alto
+        const s = p.g > 0 ? solY.reduce((a, b) => (b.y < a.y ? b : a)) : solY.reduce((a, b) => (b.y + b.h > a.y + a.h ? b : a));
+        p.y = p.g > 0 ? s.y - PH : s.y + s.h;
         p.chao = true; p.sobre = s.ent;
       } else { // bateu a cabeça
-        if (p.g > 0) p.y = s.y + s.h; else p.y = s.y - PH;
+        p.y = p.g > 0 ? Math.max(...solY.map(s => s.y + s.h)) : Math.min(...solY.map(s => s.y - PH));
       }
       p.vy = 0;
     }
@@ -7842,7 +7883,7 @@ window.RavDevil = (function () {
   'use strict';
   const M = window.LDVMotor;
   const { W, H, T, LW, LH, DT, PW, PH } = M;
-  const TENT = [0,1,1,1,1,1,0,2,6,1,0,1,0,0,0,0,0,0,0,0,0,0,8,6,0,0,2,0,1,9,3,0,1,1,0,0,0,1,0,1,47,1,1,2,1,13,0,0,0,4,1,2,0,0,1,0,0,0,1,2,2,0,1,0,0,0,3,3,9,6,3,1,0,0,3,1,2,0,2,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0]; // tentativa aprovada pelo robô para cada fase (índice = fase - 1)
+  const TENT = [0,1,1,1,0,0,0,1,6,1,0,1,0,0,0,0,0,0,0,0,0,0,3,6,0,0,2,0,1,9,3,0,1,1,0,0,0,1,0,1,32,1,1,2,1,4,0,2,11,9,1,1,0,0,1,3,0,0,1,0,2,0,1,0,0,0,14,3,9,11,3,1,0,0,0,1,2,0,1,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0]; // tentativa aprovada pelo robô para cada fase (índice = fase - 1)
 
   /* ---------- utilidades do painel ---------- */
   const $ = id => document.getElementById(id);
@@ -7919,6 +7960,7 @@ window.RavDevil = (function () {
     J = {
       n, def, e: M.criar(def, { espelho: S.modo === 'espelhado' }), acc: 0, morteT: 0, part: [], fx: [],
       tempoFase: 0, mortesFase: manterTempo && J && J.n === n ? J.mortesFase : 0,
+      marcas: J && J.n === n ? J.marcas : [], dicas: J && J.n === n ? J.dicas : 0,
       squash: 0, piscaMundo: n % 10 === 1 ? 1.6 : 0, venceuT: 0,
     };
     S.ultima = n; salvar();
@@ -7989,12 +8031,19 @@ window.RavDevil = (function () {
     const p = J.e.p;
     SOM.morte();
     J.mortesFase++; S.mortes++;
+    // marca onde morreu: as armadilhas ficam sempre no mesmo lugar, então as marcas ensinam o caminho
+    J.marcas.push({ x: p.x + PW / 2, y: Math.max(8, Math.min(LH - 8, p.y + PH / 2)) });
+    if (J.marcas.length > 40) J.marcas.shift();
     for (let i = 0; i < 26; i++) {
       const a = Math.random() * Math.PI * 2, v = 60 + Math.random() * 170;
       J.part.push({ x: p.x + PW / 2, y: p.y + PH / 2, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 60, t: 0.5 + Math.random() * 0.3, s: 2 + Math.random() * 3 });
     }
     J.morteT = 0.32;
-    if (Math.random() < 0.34 || J.mortesFase === 1) frase(FRASES[Math.floor(Math.random() * FRASES.length)]);
+    // depois de muitas mortes na mesma fase, uma dica da armadilha (sem entregar a solução)
+    const arms = J.def.armadilhas || [];
+    if (arms.length && J.dicas < arms.length && J.mortesFase >= 7 * (J.dicas + 1)) {
+      dica(DICAS[arms[J.dicas]] || 'Nada é o que parece. Preste atenção no que muda.'); J.dicas++;
+    } else if (Math.random() < 0.34 || J.mortesFase === 1) frase(FRASES[Math.floor(Math.random() * FRASES.length)]);
     if (S.modo === 'hardcore') {
       S.hc.vidas--;
       if (S.hc.vidas <= 0) {
@@ -8048,9 +8097,35 @@ window.RavDevil = (function () {
   }
 
   let fraseT = null;
+  const DICAS = {
+    espinhoSobe: 'Dica: tem espinho escondido que brota do chão. Passe rápido ou pule antes.',
+    chaoSome: 'Dica: um pedaço do chão some quando você pisa. Não pare em cima dele.',
+    tetoCai: 'Dica: o teto desaba quando você passa por baixo. Espere ele cair ou corra.',
+    blocoCai: 'Dica: um bloco despenca do alto. Dê um passo e volte para ele cair.',
+    buracoCresce: 'Dica: o buraco aumenta quando você chega perto. Pule mais cedo.',
+    platSome: 'Dica: uma plataforma desaparece. Não fique muito tempo nela.',
+    portaFalsa: 'Dica: uma das portas é falsa. Lembre qual matou você.',
+    portaFoge: 'Dica: a porta foge quando você chega. Veja para onde ela vai.',
+    inverte: 'Dica: os controles invertem por um tempo. Esquerda vira direita!',
+    gravidade: 'Dica: a gravidade vira. Use o teto como chão.',
+    persegue: 'Dica: uma serra persegue você. Não pare de andar.',
+    paredeAvanca: 'Dica: uma parede de espinhos avança. Vá direto, sem hesitar.',
+    platMexe: 'Dica: a plataforma se mexe. Espere o momento certo para pular.',
+    naoPule: 'Dica: aqui, pular é a armadilha. Tente atravessar andando.',
+    puloMuda: 'Dica: o pulo muda de força nesta fase. Teste antes de arriscar.',
+    pertoSaida: 'Dica: a armadilha está perto da saída. O final é a parte perigosa.',
+    invisivel: 'Dica: tem bloco invisível. Morra um pouco para descobrir onde ele está.',
+    paredeFalsa: 'Dica: uma parede não é parede. Tente atravessar.',
+    voltar: 'Dica: às vezes o caminho é voltar.',
+  };
+  function dica(txt) {
+    const el = $('ldv-frase'); if (!el) return;
+    el.textContent = txt; el.classList.add('show', 'dica');
+    clearTimeout(fraseT); fraseT = setTimeout(() => el.classList.remove('show', 'dica'), 4200);
+  }
   function frase(txt) {
     const el = $('ldv-frase'); if (!el) return;
-    el.textContent = txt; el.classList.add('show');
+    el.textContent = txt; el.classList.remove('dica'); el.classList.add('show');
     clearTimeout(fraseT); fraseT = setTimeout(() => el.classList.remove('show'), 1500);
   }
 
@@ -8108,6 +8183,15 @@ window.RavDevil = (function () {
         for (let y = n.y; y < n.y + n.h; y += 10) { ctx.moveTo(bx, y); ctx.lineTo(bx + lado * 7, y + 5); ctx.lineTo(bx, y + 10); }
         ctx.fill();
       }
+    }
+    // onde você já morreu nesta fase (as armadilhas não mudam de lugar)
+    if (J.marcas.length) {
+      ctx.strokeStyle = cor.acento; ctx.lineWidth = 2; ctx.lineCap = 'round';
+      J.marcas.forEach((m, i) => {
+        ctx.globalAlpha = 0.18 + 0.4 * ((i + 1) / J.marcas.length);
+        ctx.beginPath(); ctx.moveTo(m.x - 4, m.y - 4); ctx.lineTo(m.x + 4, m.y + 4); ctx.moveTo(m.x + 4, m.y - 4); ctx.lineTo(m.x - 4, m.y + 4); ctx.stroke();
+      });
+      ctx.globalAlpha = 1;
     }
     // portas (a falsa é igualzinha, claro)
     for (const p of e.portas) porta(p.x, p.y, cor);
@@ -9616,6 +9700,251 @@ window.Snake2 = (function () {
     chip() { const m = meuRk(); return m && m.melhor ? fmt(m.melhor) : ''; },
     _teste: { mundo: () => W, passoMundo, novoMundo, ENT, S: () => S, raioDe, compDe, online: () => Online._on },
   };
+})();
+
+/* RAV.GAMES · jogo do EVENTO (escolhido no painel admin) e abas Evento / Reset / Estatísticas do admin. */
+window.RavEvento = (function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = n => Number(n || 0).toLocaleString('pt-BR');
+  const api = () => (typeof App !== 'undefined' && App && App._sin) || null;
+  const sb = () => { const a = api(); return a ? a.c() : null; };
+  const tokAdm = () => { try { return sessionStorage.getItem('flappydj-admin'); } catch (e) { return null; } };
+
+  const JOGOS = [
+    { id: 'flappy', nome: 'Flappy DJ', tile: '#hub-grid .tile[onclick^="App.openGame"]', abrir: () => App.openGame() },
+    { id: 'ldv', nome: 'RAV Devil', tile: '#hub-grid .ldv-tile', abrir: () => window.RavDevil && RavDevil.abrir() },
+    { id: 'sn2', nome: 'Snake 2', tile: '#hub-grid .sn2-tile', abrir: () => window.Snake2 && Snake2.abrir() },
+    { id: 'uno', nome: 'UNO', tile: '#hub-grid .uno-tile', abrir: () => window.Uno && Uno.abrir() },
+    { id: 'sin', nome: 'Sinuca', tile: '#hub-grid .tile[onclick^="Sinuca"]', abrir: () => window.Sinuca && Sinuca.abrir() },
+    { id: 'bmb', nome: 'Bomber Blast', tile: '#hub-grid .bmb-tile', abrir: () => window.Bomber && Bomber.abrir() },
+    { id: 'snk', nome: 'Snake Vibe', tile: '#hub-grid .snk-tile', abrir: () => window.SnakeVibe && SnakeVibe.abrir() },
+  ];
+  const porId = id => JOGOS.find(j => j.id === id) || null;
+
+  // Antes de ler o banco (ou se a tabela ainda não existir), vale o de sempre: Flappy DJ.
+  let evento = 'flappy';
+  window.RAV_EVENTO_JOGO = evento;
+
+  /* ---------------- marcar o jogo do evento no site ---------------- */
+  function aplicar() {
+    window.RAV_EVENTO_JOGO = evento;
+    const j = porId(evento);
+    // blocos do hub
+    document.querySelectorAll('#hub-grid .tile').forEach(t => {
+      t.classList.remove('evento');
+      t.querySelectorAll('.tag.evento').forEach(x => x.remove());
+      if (t.dataset.tituloOrig != null) { t.title = t.dataset.tituloOrig; delete t.dataset.tituloOrig; }
+      else if (/^Evento acontecendo/.test(t.title || '')) t.title = '';
+    });
+    if (j) {
+      const t = document.querySelector(j.tile);
+      if (t) {
+        t.classList.add('evento');
+        t.insertAdjacentHTML('afterbegin', '<span class="tag evento"><i></i>EVENTO</span>');
+        t.dataset.tituloOrig = t.title || '';
+        t.title = 'Evento acontecendo: este jogo está valendo!';
+      }
+    }
+    // título do ranking aberto
+    const sup = $('rk-sup');
+    if (sup) sup.innerHTML = 'RANKING' + (j && document.body.dataset.rk === evento ? ' <span class="rk-ev">EVENTO</span>' : '');
+    // site (PC): selo do topo e cartão "AO VIVO"
+    const pill = document.querySelector('.st-pill.ev');
+    if (pill) {
+      pill.style.display = j ? '' : 'none';
+      if (j) { pill.title = 'Evento valendo: ' + j.nome; const r = pill.querySelector('.rotulo'); if (r) r.textContent = '· ' + j.nome; pill.onclick = ir; pill.removeAttribute('onclick'); }
+    }
+    const card = document.querySelector('.si-card.ev');
+    if (card) {
+      card.style.display = j ? '' : 'none';
+      if (j) {
+        const b = card.querySelector('b'); if (b) b.textContent = j.nome;
+        card.onclick = ir; card.removeAttribute('onclick');
+        if (evento !== 'flappy') { const l = $('si-lider'); if (l) l.textContent = 'Valendo agora! Jogue e suba no ranking.'; }
+      }
+    }
+    const sel = $('rav-ev-jogo'); if (sel && document.activeElement !== sel) sel.value = evento;
+    const atual = $('rav-ev-atual'); if (atual) atual.innerHTML = j ? 'Evento atual: <b>' + esc(j.nome) + '</b>' : 'Nenhum jogo em evento agora.';
+  }
+  // abre o jogo do evento (pelo selo / cartão do site)
+  function ir() {
+    const j = porId(evento); if (!j) return;
+    const logado = !!(window.App && App.logado && App.logado());
+    if (logado) j.abrir();
+    if (window.Site && Site.ir) Site.ir(logado ? '_' : j.id);
+  }
+  // o site recalcula o líder do Flappy; se o evento for outro, mantém o nosso texto
+  document.addEventListener('rav:dados', () => { if (evento !== 'flappy') { const l = $('si-lider'); if (l) l.textContent = 'Valendo agora! Jogue e suba no ranking.'; } });
+
+  async function carregar() {
+    const c = sb(); if (!c) return;
+    try {
+      const { data, error } = await c.from('rav_config').select('valor').eq('chave', 'evento').maybeSingle();
+      const row = Array.isArray(data) ? data[0] : data;
+      if (!error && row && typeof row.valor === 'string') { evento = row.valor; aplicar(); }
+    } catch (e) { /* sem a tabela ainda: fica o Flappy */ }
+  }
+  let canal = null;
+  function ouvir() {
+    const c = sb(); if (!c || canal) return;
+    canal = c.channel('rav-config')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'rav_config' }, p => {
+        const r = p.new || {}; if (r.chave === 'evento') { evento = r.valor || ''; aplicar(); }
+      })
+      .subscribe();
+  }
+
+  /* ---------------- painel admin: abas novas ---------------- */
+  const ABAS = [['ev', 'Evento'], ['reset', 'Reset'], ['est', 'Estatísticas']];
+  const RESETS = [
+    ['flappy', 'Flappy DJ', '#adm-reset'], ['ldv', 'RAV Devil', '#adm-reset21'], ['sn2', 'Snake 2', '#adm-resetmem'],
+    ['uno', 'UNO', '#adm-resetuno'], ['snk', 'Snake Vibe', '#adm-resetsnk'],
+    ['sin', 'Sinuca', null, 'fd_admin_resetar_sin', () => window.Sinuca && Sinuca.recarregar && Sinuca.recarregar()],
+    ['bmb', 'Bomber Blast', null, 'fd_admin_resetar_bmb', () => window.Bomber && Bomber.recarregar && Bomber.recarregar()],
+  ];
+  const ICONE_RESET = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg>';
+
+  function montarAdmin() {
+    const abas = $('adm-abas'), jog = $('adm-aba-jog');
+    if (!abas || !jog || $('adm-aba-ev')) return;
+    ABAS.forEach(([a, nome]) => {
+      const b = document.createElement('button'); b.type = 'button'; b.dataset.a = a; b.textContent = nome;
+      b.onclick = () => aba(a); abas.appendChild(b);
+    });
+    // Evento
+    jog.insertAdjacentHTML('afterend',
+      `<div id="adm-aba-ev" class="adm-aba rav-adm hidden">
+         <div class="rav-adm-card"><b>Jogo do EVENTO</b><p>O jogo escolhido ganha o selo <span class="rav-ev-selo"><i></i>EVENTO</span> no site do PC e no do xat (bloco do jogo e ranking), para todo mundo, na hora.</p>
+           <p id="rav-ev-atual"></p>
+           <select id="rav-ev-jogo" class="adm-in">${JOGOS.map(j => `<option value="${j.id}">${esc(j.nome)}</option>`).join('')}<option value="">Sem evento</option></select>
+           <button type="button" class="adm-ok" id="rav-ev-salvar">Salvar evento</button>
+           <div class="rav-adm-msg" id="rav-ev-msg"></div></div>
+       </div>
+       <div id="adm-aba-reset" class="adm-aba rav-adm hidden">
+         <div class="rav-adm-card"><b>Resetar ranking</b><p>Apaga o ranking do jogo escolhido. Clique duas vezes para confirmar. Não dá para desfazer.</p>
+           <div class="rav-reset-grade" id="rav-reset-grade"></div>
+           <div class="rav-adm-msg" id="rav-reset-msg"></div></div>
+       </div>
+       <div id="adm-aba-est" class="adm-aba rav-adm hidden">
+         <div class="rav-est-topo"><span id="rav-est-quando">Resumo das jogadas</span><button type="button" class="adm-ghost" id="rav-est-atualizar">Atualizar</button></div>
+         <div id="rav-est-totais" class="rav-est-totais"></div>
+         <div id="rav-est-lista" class="rav-est-lista"></div>
+         <div class="rav-adm-msg" id="rav-est-msg"></div>
+       </div>`);
+    $('rav-ev-salvar').onclick = salvarEvento;
+    // as abas antigas (Jogadores / IPs) também precisam esconder as novas
+    if (window.AdmIps && AdmIps.aba && !AdmIps._rav) {
+      const orig = AdmIps.aba;
+      AdmIps.aba = a => { document.querySelectorAll('#adm-dash .rav-adm').forEach(x => x.classList.add('hidden')); orig(a); };
+      AdmIps._rav = true;
+    }
+    $('rav-est-atualizar').onclick = estatisticas;
+    // Reset: os botões que já existiam vêm para cá (com o que já faziam); Sinuca e Bomber são novos
+    const grade = $('rav-reset-grade');
+    RESETS.forEach(([id, nome, sel, rpc, depois]) => {
+      let b = sel && document.querySelector(sel);
+      if (b) { const pai = b.parentElement; grade.appendChild(b); if (pai && pai.classList.contains('adm-acoes') && !pai.querySelector('button')) pai.remove(); }
+      else {
+        b = document.createElement('button'); b.type = 'button'; b.className = 'adm-danger';
+        b.innerHTML = ICONE_RESET + ' <span>Resetar ' + esc(nome) + '</span>';
+        b.onclick = () => confirmar(b) && resetar(rpc, nome, depois);
+        grade.appendChild(b);
+      }
+      const sp = b.querySelector('span'); if (sp && !b.classList.contains('confirm')) sp.textContent = 'Resetar ' + nome;
+    });
+    aplicar();
+  }
+  function confirmar(b) {
+    if (b.classList.contains('confirm')) { clearTimeout(b._t); b.classList.remove('confirm'); b.innerHTML = b._html; return true; }
+    b._html = b.innerHTML; b.classList.add('confirm'); b.querySelector('span').textContent = 'Clique de novo para confirmar';
+    b._t = setTimeout(() => { b.classList.remove('confirm'); b.innerHTML = b._html; }, 3000);
+    return false;
+  }
+  function msg(id, t, tipo) { const el = $(id); if (el) { el.textContent = t || ''; el.className = 'rav-adm-msg ' + (tipo || ''); } }
+  function erroTxt(r, e) {
+    const t = String((r && r.erro) || (e && (e.message || e.details)) || e || '');
+    if (/ADMIN_SESSAO|SESSAO_INVALIDA/.test(t)) return 'Sessão do admin expirou. Entre de novo.';
+    if (/Could not find the function|does not exist|PGRST202|42883|rav_config|PGRST205/i.test(t)) return 'Falta rodar o SQL novo (rav-atualizacao-supabase.sql) no Supabase.';
+    if (/Failed to fetch|NetworkError/i.test(t)) return 'Sem conexão com o servidor.';
+    return 'Erro: ' + t.slice(0, 90);
+  }
+  async function rpc(nome, args) {
+    const c = sb(); if (!c) throw new Error('Sem conexão com o servidor.');
+    const { data, error } = await c.rpc(nome, Object.assign({ p_token: tokAdm() }, args || {}));
+    if (error) throw error;
+    return data;
+  }
+  async function salvarEvento() {
+    const v = $('rav-ev-jogo').value;
+    msg('rav-ev-msg', 'Salvando...');
+    try {
+      const r = await rpc('fd_admin_evento', { p_jogo: v });
+      if (!r || !r.ok) return msg('rav-ev-msg', erroTxt(r), 'err');
+      evento = r.evento || ''; aplicar();
+      msg('rav-ev-msg', evento ? 'Pronto! ' + porId(evento).nome + ' agora é o jogo do EVENTO.' : 'Pronto! Nenhum jogo em evento.', 'ok');
+    } catch (e) { msg('rav-ev-msg', erroTxt(null, e), 'err'); }
+  }
+  async function resetar(nomeRpc, nome, depois) {
+    msg('rav-reset-msg', 'Resetando ' + nome + '...');
+    try {
+      const r = await rpc(nomeRpc);
+      if (!r || !r.ok) return msg('rav-reset-msg', erroTxt(r), 'err');
+      try { depois && depois(); } catch (e) { }
+      msg('rav-reset-msg', nome + ': ranking resetado! ' + fmt(r.removidos) + (r.removidos === 1 ? ' jogador zerado.' : ' jogadores zerados.'), 'ok');
+    } catch (e) { msg('rav-reset-msg', erroTxt(null, e), 'err'); }
+  }
+  async function estatisticas() {
+    msg('rav-est-msg', 'Carregando...');
+    try {
+      const r = await rpc('rav_admin_estatisticas');
+      if (!r || !r.ok) return msg('rav-est-msg', erroTxt(r), 'err');
+      msg('rav-est-msg', '');
+      const js = r.jogos || [];
+      const soma = k => js.reduce((a, j) => a + Number(j[k] || 0), 0);
+      $('rav-est-totais').innerHTML = [
+        ['Partidas', fmt(soma('partidas') - Number((js.find(j => j.id === 'ldv') || {}).partidas || 0))],
+        ['Fases RAV Devil', fmt((js.find(j => j.id === 'ldv') || {}).partidas)],
+        ['Jogaram hoje', fmt(soma('hoje'))],
+        ['Em 7 dias', fmt(soma('semana'))],
+      ].map(([t, v]) => `<div><b>${v}</b><small>${t}</small></div>`).join('');
+      const max = Math.max(1, ...js.map(j => Number(j.partidas || 0)));
+      $('rav-est-lista').innerHTML = js.map(j => `
+        <div class="rav-est-jogo${j.id === evento ? ' ev' : ''}">
+          <div class="rav-est-cab"><b>${esc(j.nome)}</b>${j.id === evento ? '<span class="rav-ev-selo"><i></i>EVENTO</span>' : ''}${j.existe === false ? '<em>sem tabela</em>' : ''}</div>
+          <div class="rav-est-barra"><i style="width:${Math.round(Number(j.partidas || 0) / max * 100)}%"></i></div>
+          <div class="rav-est-nums"><span><b>${fmt(j.partidas)}</b> ${esc((j.rotulo || 'Partidas').toLowerCase())}</span><span><b>${fmt(j.jogadores)}</b> no ranking</span><span><b>${fmt(j.hoje)}</b> hoje</span><span><b>${fmt(j.semana)}</b> em 7 dias</span></div>
+          <div class="rav-est-lider">${j.lider ? '🏆 ' + esc(j.lider.nome) + ' · ' + esc(j.lider.valor) : 'Ninguém no ranking ainda'}</div>
+        </div>`).join('');
+      const q = new Date(r.gerado_em || Date.now());
+      $('rav-est-quando').textContent = 'Resumo das jogadas · ' + q.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+    } catch (e) { msg('rav-est-msg', erroTxt(null, e), 'err'); }
+  }
+  function aba(a) {
+    document.querySelectorAll('#adm-dash .adm-aba').forEach(x => x.classList.toggle('hidden', x.id !== 'adm-aba-' + a));
+    document.querySelectorAll('#adm-abas button').forEach(b => b.classList.toggle('on', b.dataset.a === a));
+    if (a === 'est') estatisticas();
+    if (a === 'ev') aplicar();
+  }
+
+  function iniciar() {
+    montarAdmin();
+    aplicar();
+    carregar(); ouvir();
+    // o título do ranking é redesenhado pelo site ao trocar de jogo
+    const sup = $('rk-sup');
+    if (sup) new MutationObserver(() => {
+      const quer = 'RANKING' + (porId(evento) && document.body.dataset.rk === evento ? ' <span class="rk-ev">EVENTO</span>' : '');
+      if (sup.innerHTML !== quer) sup.innerHTML = quer;
+    }).observe(sup, { childList: true, characterData: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => setTimeout(iniciar, 0));
+  else setTimeout(iniciar, 0);
+  // a conexão do Supabase pode ficar pronta depois do login
+  setTimeout(() => { carregar(); ouvir(); }, 1500);
+
+  return { aba, ir, carregar, estado: () => evento };
 })();
 
 </script></body></html>

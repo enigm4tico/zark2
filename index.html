@@ -8928,23 +8928,22 @@ window.Snake2 = (function () {
     ctx.strokeStyle = 'rgba(255,60,80,.55)'; ctx.lineWidth = 18 / z * z; ctx.beginPath(); ctx.arc(0, 0, RAIO, 0, TAU); ctx.stroke();
     ctx.strokeStyle = 'rgba(255,60,80,.15)'; ctx.lineWidth = 60; ctx.beginPath(); ctx.arc(0, 0, RAIO + 30, 0, TAU); ctx.stroke();
     const x0 = cam.x - larg / 2 / z - 40, x1 = cam.x + larg / 2 / z + 40, y0 = cam.y - alt / 2 / z - 40, y1 = cam.y + alt / 2 / z + 40;
-    // comida (só a visível)
-    ctx.globalCompositeOperation = 'lighter';
+    // comida (só a visível) — sem "lighter" (mistura aditiva custa mais) e sem pulso
+    // calculado por item (eram 2 Math.sin() por comida visível, toda hora)
     const g0x = Math.floor(x0 / CELULA), g1x = Math.floor(x1 / CELULA), g0y = Math.floor(y0 / CELULA), g1y = Math.floor(y1 / CELULA);
-    const pulso = W.t * 3;
     for (let gx = g0x; gx <= g1x; gx++) for (let gy = g0y; gy <= g1y; gy++) {
       const b = W.gradeC.get((gx + 500) * 2000 + (gy + 500)); if (!b) continue;
       for (const i of b) {
         const doce = W.fc[i] === COR_DOCE;
         const v = W.fv[i];
-        const r = doce ? (11 + 3 * Math.sin(pulso * 2.2 + i)) : (3 + Math.min(9, v * 1.4)) * (1 + 0.12 * Math.sin(pulso + i));
+        const r = doce ? 12 : (3 + Math.min(9, v * 1.4));
         const img = brilho(CORES_COMIDA[W.fc[i]]);
         ctx.drawImage(img, W.fx[i] - r * 2, W.fy[i] - r * 2, r * 4, r * 4);
         if (doce) { const img2 = brilho('#ffffff'); ctx.drawImage(img2, W.fx[i] - r, W.fy[i] - r, r * 2, r * 2); }
       }
     }
     for (const q of W.part) { ctx.globalAlpha = Math.max(0, q.t * 2); ctx.drawImage(brilho(q.cor.startsWith('#') ? q.cor : '#ffffff'), q.x - 8, q.y - 8, 16, 16); }
-    ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
+    ctx.globalAlpha = 1;
     // cobras (as menores por cima)
     const vis = W.cobras.filter(c => { if (!c.vivo) return false; const m = 600 + compDe(c.massa); return c.x > x0 - m && c.x < x1 + m && c.y > y0 - m && c.y < y1 + m; }).sort((a, b) => b.massa - a.massa);
     for (const c of vis) desenharCobra(c, x0, x1, y0, y1, alta);
@@ -8962,12 +8961,14 @@ window.Snake2 = (function () {
   function desenharCobra(c, x0, x1, y0, y1, alta) {
     const sk = skinPor(c.skin), r = raioDe(c.massa), pts = c.pts, n = pts.length / 2;
     const turbo = c.turbo && c.massa > 14;
-    const passo = Math.max(1, Math.round(r * 0.45 / SEG));
+    // segmentos um pouco mais espaçados (menos sprites desenhados por cobra, principalmente nas gigantes)
+    const passo = Math.max(1, Math.round(r * 0.6 / SEG));
     const corFixa = alta ? null : corPrincipal(sk);
     // cobra de jogador de verdade (eu ou outra pessoa, nunca cobra da máquina) ganha um
     // contorno colorido, diferente por jogador, pra não confundir com outra cobra parecida
     const chaveJog = c.chave || c.remoto || (c.jogador ? (eu().key || 'anon') : '');
     const corContorno = chaveJog ? corDoJogador(chaveJog) : null;
+    let passoContorno = 0;
     // do rabo para a cabeça
     for (let i = n - 1; i >= 0; i -= passo) {
       const x = pts[i * 2], y = pts[i * 2 + 1];
@@ -8975,7 +8976,8 @@ window.Snake2 = (function () {
       const k = 1 - (i / n) * 0.25;
       const cor = corFixa || corGomo(sk, Math.floor(i / passo), Math.ceil(n / passo), W.t);
       const rr = r * k;
-      if (corContorno) { const borda = sprite(corContorno, rr + 2.4, false); ctx.drawImage(borda, x - borda.width / 2, y - borda.height / 2); }
+      // contorno desenhado só a cada 2 segmentos (ainda parece contínuo, custa metade)
+      if (corContorno && (passoContorno++ & 1) === 0) { const borda = sprite(corContorno, rr + 2.4, false); ctx.drawImage(borda, x - borda.width / 2, y - borda.height / 2); }
       const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), rr, alta && (sk.neon || (turbo && c.jogador)));
       const s = img.width / 2;
       ctx.drawImage(img, x - s, y - s);

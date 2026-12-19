@@ -8918,7 +8918,7 @@ window.Snake2 = (function () {
     for (const q of W.part) { ctx.globalAlpha = Math.max(0, q.t * 2); ctx.drawImage(brilho(q.cor.startsWith('#') ? q.cor : '#ffffff'), q.x - 8, q.y - 8, 16, 16); }
     ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     // cobras (as menores por cima)
-    const vis = W.cobras.filter(c => c.vivo && c.x > x0 - 600 && c.x < x1 + 600 && c.y > y0 - 600 && c.y < y1 + 600).sort((a, b) => b.massa - a.massa);
+    const vis = W.cobras.filter(c => { if (!c.vivo) return false; const m = 600 + compDe(c.massa); return c.x > x0 - m && c.x < x1 + m && c.y > y0 - m && c.y < y1 + m; }).sort((a, b) => b.massa - a.massa);
     for (const c of vis) desenharCobra(c, x0, x1, y0, y1, alta);
     // nomes
     ctx.font = '700 ' + Math.round(12 / z) + 'px Poppins,system-ui,sans-serif'; ctx.textAlign = 'center';

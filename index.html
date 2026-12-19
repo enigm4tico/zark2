@@ -9520,7 +9520,13 @@ window.Snake2 = (function () {
           const m = W.meta && W.meta.get(id); if (m) vestir(c, m);
         }
         const x = sa.x + (sb_.x - sa.x) * k, y = sa.y + (sb_.y - sa.y) * k;
-        const pulo = c.x == null || Math.hypot(x - c.x, y - c.y) > 220 || (!c.vivo && sb_.vivo);
+        // "pulo" = reconstrói a cauda do zero em linha reta (só deve acontecer quando a cobra é
+        // nova na tela ou acabou de renascer). Um salto de posição comum (lag, ou o anfitrião
+        // com a aba em segundo plano, que manda até 1,5s de movimento de uma vez) NÃO deve
+        // forçar isso: a cobra é grande (cauda longa = compDe(massa)/SEG pontos) e virar uma
+        // reta do tamanho da cauda inteira é o que fazia cobras grandes "sumirem" (corpo errado
+        // na tela de quem não é o anfitrião) e gente morrer sem ver onde bateu.
+        const pulo = c.x == null || Math.hypot(x - c.x, y - c.y) > 3000 || (!c.vivo && sb_.vivo);
         c.x = x; c.y = y; c.ang = sa.ang + angDif(sa.ang, sb_.ang) * k;
         c.massa = sa.massa + (sb_.massa - sa.massa) * k; c.maxMassa = Math.max(c.maxMassa || 0, c.massa);
         c.turbo = sb_.turbo; c.vivo = sb_.vivo;

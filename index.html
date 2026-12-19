@@ -436,9 +436,11 @@ body:not([data-tela=sn2]) #section-sn2{display:none}body[data-tela=sn2] .rk-seta
 <div id="ldv-config" class="ldv-tela hidden"><div class="ldv-sub"><button type="button" class="ldv-voltar" onclick="RavDevil.menu()">‹ Voltar</button><b>Configurações</b></div><div class="ldv-cfg"><span>Som</span><button type="button" class="ldv-btn mini" id="ldv-cfg-som" onclick="RavDevil.som()">Ligado</button></div><div class="ldv-cfg-tit">Modo de jogo</div><div id="ldv-modos"><button type="button" class="ldv-modo" data-m="normal"><b>Normal</b><small>Tentativas ilimitadas</small></button><button type="button" class="ldv-modo" data-m="hardcore"><b>Hardcore</b><small>5 vidas por mundo. Acabou, volta ao começo do mundo</small></button><button type="button" class="ldv-modo" data-m="speedrun"><b>Speedrun</b><small>Cronômetro contínuo da fase 1 até a 100</small></button><button type="button" class="ldv-modo" data-m="espelhado"><b>Espelhado</b><small>Todas as fases invertidas na horizontal</small></button></div><p class="ldv-ajuda">O progresso das fases vale para o ranking em qualquer modo.</p></div>
 <div id="ldv-jogo" class="ldv-tela hidden"><div class="ldv-hud"><span id="ldv-hud-fase">Fase 1</span><span id="ldv-hud-mortes">☠ 0</span><span id="ldv-hud-tempo">⏱ 0,0s</span></div><div id="ldv-titulo-fase"></div><div id="ldv-palco"><canvas id="ldv-canvas" width="300" height="440"></canvas><div id="ldv-frase"></div><div class="ldv-toque"><button type="button" id="ldv-t-esq" aria-label="Esquerda">◀</button><button type="button" id="ldv-t-dir" aria-label="Direita">▶</button><button type="button" id="ldv-t-pulo" aria-label="Pular">▲</button></div><div id="ldv-pausa" class="hidden"><b>Pausado</b><button type="button" class="ldv-btn ouro" onclick="RavDevil.pausar()">CONTINUAR</button><button type="button" class="ldv-btn" onclick="RavDevil.reiniciar()">REINICIAR FASE</button><button type="button" class="ldv-btn ghost" onclick="RavDevil.menu()">MENU</button></div></div></div>
 </div></section><section id="section-sn2" class="panel prism sheen"><div class="panel-head"><h2><span class="sn2-logo" aria-hidden="true"></span>Snake <span class="brand-prism">2</span></h2><div class="head-right"><span class="badge prism" id="sn2-badge" title="Seu recorde">★ 0</span><button type="button" class="x-btn" title="Voltar" onclick="Snake2.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="sn2-body"><div id="sn2-toast"></div>
-<div id="sn2-menu" class="sn2-tela"><div class="sn2-hero"><canvas id="sn2-menu-bg"></canvas><div class="sn2-marca"><span>SNAKE</span><b>2</b><small>ARENA DE ENERGIA</small></div></div><label class="sn2-campo"><span>Nickname</span><input id="sn2-nick" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Seu nome na arena"></label><button type="button" class="sn2-btn verde" onclick="Snake2.jogar()">JOGAR</button><button type="button" class="sn2-btn" onclick="Snake2.skins()">PERSONALIZAR COBRA</button><button type="button" class="sn2-btn ghost" onclick="Snake2.config()">CONFIGURAÇÕES</button><div class="sn2-recorde">Recorde pessoal: <b id="sn2-recorde">0</b></div><p class="sn2-ajuda">O mouse guia a cobra · clique ou Espaço = turbo (gasta massa) · no celular, toque para guiar e use o botão TURBO. Coma energia, cresça e faça os outros baterem em você.</p></div>
+<div id="sn2-menu" class="sn2-tela"><div class="sn2-hero"><canvas id="sn2-menu-bg"></canvas><div class="sn2-marca"><span>SNAKE</span><b>2</b><small>ARENA DE ENERGIA</small></div></div><label class="sn2-campo"><span>Nickname</span><input id="sn2-nick" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Seu nome na arena"></label><button type="button" class="sn2-btn verde" onclick="Snake2.jogar()">JOGAR</button><button type="button" class="sn2-btn azul" onclick="Snake2.salas()">SALA ONLINE · ATÉ 6</button><button type="button" class="sn2-btn" onclick="Snake2.skins()">PERSONALIZAR COBRA</button><button type="button" class="sn2-btn ghost" onclick="Snake2.config()">CONFIGURAÇÕES</button><div class="sn2-recorde">Recorde pessoal: <b id="sn2-recorde">0</b></div><p class="sn2-ajuda">O mouse guia a cobra · clique ou Espaço = turbo (gasta massa) · no celular, toque para guiar e use o botão TURBO. Coma energia, cresça e faça os outros baterem em você.</p></div>
 <div id="sn2-skins" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Personalizar cobra</b></div><canvas id="sn2-previa"></canvas><div class="sn2-tit">Skin</div><div id="sn2-skins-lista"></div><div class="sn2-tit">Olhos</div><div id="sn2-olhos-lista"></div></div>
-<div id="sn2-config" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Configurações</b></div><div class="sn2-cfg"><span>Som</span><button type="button" class="sn2-btn mini" id="sn2-cfg-som" onclick="Snake2.som()">Ligado</button></div></div>
+<div id="sn2-config" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Configurações</b></div><div class="sn2-cfg"><span>Som</span><button type="button" class="sn2-btn mini" id="sn2-cfg-som" onclick="Snake2.som()">Ligado</button></div><div class="sn2-cfg"><span>Gráficos</span><button type="button" class="sn2-btn mini" id="sn2-cfg-qual" onclick="Snake2.qualidade()">Alta</button></div><div class="sn2-cfg col"><span>Cobras da máquina</span><div id="sn2-cfg-bots"><button type="button" data-n="30" onclick="Snake2.bots(30)">30</button><button type="button" data-n="40" onclick="Snake2.bots(40)">40</button><button type="button" data-n="50" onclick="Snake2.bots(50)">50</button></div></div><p class="sn2-ajuda">Gráficos leves tiram o brilho neon, para aparelhos mais simples.</p></div>
+<div id="sn2-salas" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Salas online</b></div><button type="button" class="sn2-btn verde" onclick="Snake2.criar()">＋ CRIAR SALA</button><form class="sn2-codigo" autocomplete="off" onsubmit="event.preventDefault();Snake2.entrar()"><input id="sn2-cod" maxlength="4" placeholder="CÓDIGO DA SALA" spellcheck="false" autocomplete="off"><button type="submit">Entrar</button></form><div class="sn2-tit">Salas abertas</div><div id="sn2-lista"></div><p class="sn2-ajuda">Até 6 pessoas na mesma arena, com as cobras da máquina completando.</p></div>
+<div id="sn2-sala" class="sn2-tela hidden"><div class="sn2-sala-top"><div><small>SALA</small><b id="sn2-sala-cod">----</b></div><span>Passe o código para os amigos</span><em id="sn2-sala-n">1/6</em></div><div id="sn2-membros"></div><div class="sn2-ajuda" id="sn2-sala-info"></div><div class="sn2-acoes"><button type="button" class="sn2-btn ghost" onclick="Snake2.sairSala()">Sair da sala</button><button type="button" class="sn2-btn verde hidden" id="sn2-iniciar" onclick="Snake2.iniciarOnline()">INICIAR ▶</button></div></div>
 <div id="sn2-jogo" class="sn2-tela hidden"><div id="sn2-palco"><canvas id="sn2-canvas"></canvas><button type="button" id="sn2-turbo">TURBO</button><div id="sn2-fim" class="hidden"><div class="sn2-fim-card"><small>FIM DE JOGO</small><b id="sn2-fim-nick"></b><div class="sn2-fim-pts"><span id="sn2-fim-pts">0</span><small>pontos</small></div><div id="sn2-fim-novo" class="hidden">NOVO RECORDE!</div><div class="sn2-fim-grid"><div><b id="sn2-fim-comp">0</b><small>maior comprimento</small></div><div><b id="sn2-fim-tempo">0:00</b><small>sobreviveu</small></div><div><b id="sn2-fim-abates">0</b><small>eliminados</small></div><div><b id="sn2-fim-recorde">0</b><small>recorde</small></div></div><button type="button" class="sn2-btn verde" id="sn2-fim-b1" onclick="Snake2.deNovo()">JOGAR NOVAMENTE</button><button type="button" class="sn2-btn ghost" id="sn2-fim-b2" onclick="Snake2.sairDoJogo()">VOLTAR AO MENU</button></div></div></div></div>
 </div></section><section id="section-admin" class="panel prism sheen"><div class="panel-head"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Admin</h2><div class="head-right"><button type="button" class="adm-cancel hidden" id="adm-sair" onclick="App.adminSair()" style="height:32px">Sair</button> <button type="button" id="btn-close-adm" class="x-btn" title="Fechar" onclick="App.fecharAdmin()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="adm-body"><form id="adm-login" autocomplete="off" onsubmit="event.preventDefault(); App.adminEntrar();"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg><h3>Painel do admin</h3><p>Acesso restrito</p><label class="la-field"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3m-3 3l3 3m-6 0l2 2"/></svg> <input id="adm-senha" type="password" maxlength="30" placeholder="Senha do admin" autocomplete="off"></label> <button type="submit" class="play-btn" id="adm-btn-entrar" style="height:54px;font-size:20px;animation:none"><span>ENTRAR</span></button><div id="adm-login-msg"></div></form><div id="adm-dash" class="hidden"><div class="adm-abas" id="adm-abas"><button type="button" class="on" data-a="jog" onclick="AdmIps.aba('jog')">Jogadores</button><button type="button" data-a="ips" onclick="AdmIps.aba('ips')">IPs</button></div><div id="adm-aba-jog" class="adm-aba"><div class="adm-stats"><div><b id="st-contas">0</b><small>Contas</small></div><div><b id="st-ranking">0</b><small>No ranking</small></div><div><b id="st-partidas">0</b><small>Partidas</small></div><div><b id="st-hoje">0</b><small>Hoje</small></div></div><label class="la-field adm-busca"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg> <input id="adm-busca" placeholder="Buscar jogador" autocomplete="off" spellcheck="false"></label><div id="adm-lista"></div><div id="adm-trocar" class="hidden"><label class="la-field"><input class="adm-in" id="adm-atual" type="password" placeholder="Senha atual"></label> <label class="la-field"><input class="adm-in" id="adm-nova" type="password" placeholder="Nova senha (mín. 6)"></label><div class="row"><button type="button" class="adm-ok" style="flex:1" onclick="App.adminTrocarSenha()">Salvar senha</button><button type="button" class="adm-cancel" onclick="App.adminTrocarAbrir(false)">Cancelar</button></div></div><div class="adm-acoes"><button type="button" class="adm-danger" id="adm-reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg> <span>Resetar Flappy</span></button> <button type="button" class="adm-danger" id="adm-reset21"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg> <span>Resetar RAV Devil</span></button></div><div class="adm-acoes"><button type="button" class="adm-danger" id="adm-resetmem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg> <span>Resetar Snake 2</span></button> <button type="button" class="adm-danger" id="adm-resetuno"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg> <span>Resetar UNO</span></button></div><div class="adm-acoes"><button type="button" class="adm-danger" id="adm-resetsnk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 109-9 9.7 9.7 0 00-6.7 2.8L3 8"/><path d="M3 3v5h5"/></svg><span>Resetar Snake Vibe</span></button></div><div class="adm-acoes"><button type="button" class="adm-ghost" onclick="App.adminTrocarAbrir(true)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3m-3 3l3 3m-6 0l2 2"/></svg> Trocar senha</button></div></div><div id="adm-aba-ips" class="adm-aba hidden"><div class="adm-stats"><div><b id="ip-st-jog">0</b><small>Jogadores</small></div><div><b id="ip-st-ips">0</b><small>IPs</small></div><div><b id="ip-st-comp">0</b><small>IP repetido</small></div><div><b id="ip-st-hoje">0</b><small>24 h</small></div></div><div class="adm-abas ip-modos" id="ip-modos"><button type="button" class="on" data-m="ultimos" onclick="AdmIps.modo('ultimos')">Últimos acessos</button><button type="button" data-m="grupos" onclick="AdmIps.modo('grupos')">Mesmo IP</button></div><div id="ip-busca-box" class="ip-busca-box"><label class="la-field adm-busca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg> <input id="ip-busca" placeholder="Buscar nome ou IP" autocomplete="off" spellcheck="false"></label><button type="button" class="adm-ghost ip-atualizar" title="Atualizar" onclick="AdmIps.carregar()">↻</button></div><div id="ip-lista"></div></div><div id="adm-msg"></div></div></div></section><section id="section-game" class="panel prism sheen"><div class="panel-head"><h2><span>Flappy <span class="brand-prism">DJ</span></span></h2><div class="head-right"><span class="badge prism" id="game-badge">Escolha seu DJ</span> <button type="button" id="btn-close" title="Fechar o jogo" onclick="App.closeGame()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="game-body"><div id="stage"><canvas id="game-canvas"></canvas><div id="toast"></div><div class="screen dim" id="scr-select"><h3>Escolha seu DJ</h3><div id="dj-grid"></div></div><div class="screen hidden" id="scr-ready"><span class="tap">CLIQUE PARA VOAR</span><p>Clique, toque ou aperte Espaço</p><button type="button" id="btn-pts" class="pts-tg" onpointerdown="event.stopPropagation()" onclick="event.stopPropagation();FDPts.alternar();this.blur()"></button></div><div class="screen dim hidden" id="scr-over"><h3>Fim de jogo!</h3><span id="new-record" class="hidden">NOVO RECORDE!</span><div class="over-card"><div><small>Pontos</small><b id="over-score">0</b></div><div><small>Recorde</small><b class="gold" id="over-best">0</b></div></div><p id="over-pos"></p><div class="over-btns"><button type="button" class="gbtn gbtn-main" onclick="App.restart()"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6h6"/><path d="M20 12a8 8 0 00-14.9-4L4 10m16 10v-6h-6"/><path d="M4 12a8 8 0 0014.9 4l1.1-2"/></svg> De novo</button> <button type="button" class="gbtn gbtn-ghost" onclick="App.showSelect()">Trocar DJ</button></div></div></div><div id="game-bar"><div class="cur" id="cur-dj"><span>Escolha um DJ para jogar</span></div><span class="best-chip" id="cur-best" title="Seu recorde"></span> <button type="button" id="btn-change" onclick="App.showSelect()"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/></svg> Trocar</button></div></div></section></div></aside><aside id="right-panel"><div id="right-inner"><section id="section-rank" class="panel prism sheen"><div class="panel-head"><div class="rk-head"><button type="button" class="rk-seta" title="Ranking anterior" onclick="App.rankPasso(-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><div class="rk-tit"><span class="rk-ic" id="rk-ic"></span><div><small id="rk-sup">RANKING</small><b id="rk-nome">Flappy DJ</b></div></div><button type="button" class="rk-seta" title="Próximo ranking" onclick="App.rankPasso(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div><span class="badge prism" title="Jogadores no ranking (ao vivo)"><span class="live-dot" id="live-dot"></span><span id="rank-badge">0</span></span></div><div id="rk-sin-modos"><button type="button" data-m="on" class="on" onclick="Sinuca.rkModo('on')">Online</button><button type="button" data-m="cpu" onclick="Sinuca.rkModo('cpu')">vs CPU</button></div><div id="rank-list"></div><div id="rank-foot"></div></section></div></aside></main></div><nav id="site-tabs"><button type="button" class="on" data-p="jogo" onclick="Site.pane('jogo')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10a5 5 0 015 5v1a4 4 0 01-7.2 2.4L13.5 14h-3l-1.3 1.4A4 4 0 012 13v-1a5 5 0 015-5zm1 3v1.5H6.5v1.5H8v1.5h1.5V13H11v-1.5H9.5V10H8zm7.5 1.2a1 1 0 100 2 1 1 0 000-2zm2.3-1.6a1 1 0 100 2 1 1 0 000-2z"/></svg>Jogo</button> <button type="button" data-p="rank" onclick="Site.pane('rank')"><svg viewBox="0 0 24 24"><use href="#trophy"/></svg><span id="tab-rank-txt">Ranking</span></button></nav><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style>.pts-tg{margin-top:4px;display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 15px;border-radius:999px;border:1px solid var(--line-hi);background:rgba(0,0,0,.5);color:#fff;font:700 13px Poppins,system-ui,sans-serif;cursor:pointer;transition:background .15s}.pts-tg:hover{background:rgba(255,255,255,.12)}.pts-tg svg{width:17px;height:17px}.pts-tg.off{color:var(--txt-muted)}</style><script>/* Flappy: mostrar/ocultar pontos durante o jogo (fica salvo no aparelho) */window.FDPts=(function(){const K="flappydj-ocultar-pts";let oculto=false;try{oculto=localStorage.getItem(K)==="1"}catch(e){}const ON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.4 10.4 0 0112 5c6.4 0 10 7 10 7a17 17 0 01-3.2 4.1M6.6 6.6A16.6 16.6 0 002 12s3.6 7 10 7a9.8 9.8 0 005.4-1.6"/><path d="M9.9 9.9a3 3 0 004.2 4.2"/></svg>';function pintar(){const b=document.getElementById("btn-pts");if(!b)return;b.classList.toggle("off",oculto);b.innerHTML=(oculto?OFF+"Pontos ocultos durante o jogo":ON+"Pontos visíveis durante o jogo");b.title="Clique para "+(oculto?"mostrar":"ocultar")+" os pontos"}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",pintar):pintar();return{get oculto(){return oculto},alternar(){oculto=!oculto;try{localStorage.setItem(K,oculto?"1":"0")}catch(e){}pintar()}}})();</script><script>/* ==================== CONFIGURAÇÃO (edite aqui) ==================== */
   /* Supabase > Project Settings > API: "Project URL" e a chave pública
@@ -8479,8 +8481,7 @@ window.Snake2 = (function () {
   const angDif = (a, b) => { let d = (b - a) % TAU; if (d > Math.PI) d -= TAU; if (d < -Math.PI) d += TAU; return d; };
 
   /* ======================= Skins ======================= */
-  // Paleta simples e padronizada: 20 cores sólidas, sem degradê, neon, metal,
-  // bandeira, listra ou arco-íris — mais leve de desenhar (1 cor só por cobra).
+  // Cada skin é uma função (índice do gomo) → cor. Bandeiras são faixas de cores.
   const SKINS = [
     { id: 'verde', nome: 'Verde', tipo: 'Sólida', cores: ['#36e27b'] },
     { id: 'azul', nome: 'Azul', tipo: 'Sólida', cores: ['#3ba7ff'] },
@@ -8488,20 +8489,26 @@ window.Snake2 = (function () {
     { id: 'vermelho', nome: 'Vermelho', tipo: 'Sólida', cores: ['#ff4d5e'] },
     { id: 'amarelo', nome: 'Amarelo', tipo: 'Sólida', cores: ['#ffd23f'] },
     { id: 'branco', nome: 'Branco', tipo: 'Sólida', cores: ['#f2f4ff'] },
-    { id: 'laranja', nome: 'Laranja', tipo: 'Sólida', cores: ['#ff9640'] },
-    { id: 'rosa', nome: 'Rosa', tipo: 'Sólida', cores: ['#ff6fae'] },
-    { id: 'ciano', nome: 'Ciano', tipo: 'Sólida', cores: ['#2ef9ff'] },
-    { id: 'limao', nome: 'Limão', tipo: 'Sólida', cores: ['#aef23f'] },
-    { id: 'indigo', nome: 'Índigo', tipo: 'Sólida', cores: ['#5b6bff'] },
-    { id: 'coral', nome: 'Coral', tipo: 'Sólida', cores: ['#ff7a5c'] },
-    { id: 'turquesa', nome: 'Turquesa', tipo: 'Sólida', cores: ['#2fe0c0'] },
-    { id: 'violeta', nome: 'Violeta', tipo: 'Sólida', cores: ['#c060ff'] },
-    { id: 'ouro', nome: 'Ouro', tipo: 'Sólida', cores: ['#f5c542'] },
-    { id: 'cinza', nome: 'Cinza', tipo: 'Sólida', cores: ['#aab2c0'] },
-    { id: 'marrom', nome: 'Marrom', tipo: 'Sólida', cores: ['#b07a4a'] },
-    { id: 'salmao', nome: 'Salmão', tipo: 'Sólida', cores: ['#ff8fa3'] },
-    { id: 'petroleo', nome: 'Petróleo', tipo: 'Sólida', cores: ['#2a8f9d'] },
-    { id: 'grafite', nome: 'Grafite', tipo: 'Sólida', cores: ['#5a6072'] },
+    { id: 'oceano', nome: 'Oceano', tipo: 'Degradê', grad: ['#00e0ff', '#3b5bff'] },
+    { id: 'fogo', nome: 'Fogo', tipo: 'Degradê', grad: ['#ffe14d', '#ff3d2e'] },
+    { id: 'aurora', nome: 'Aurora', tipo: 'Degradê', grad: ['#36e27b', '#a66bff'] },
+    { id: 'neonv', nome: 'Neon verde', tipo: 'Neon', cores: ['#39ff88'], neon: true },
+    { id: 'neonr', nome: 'Neon rosa', tipo: 'Neon', cores: ['#ff3df2'], neon: true },
+    { id: 'neona', nome: 'Neon azul', tipo: 'Neon', cores: ['#2ef9ff'], neon: true },
+    { id: 'ouro', nome: 'Ouro', tipo: 'Metálica', cores: ['#f5c542', '#fff1b8', '#b8860b'], metal: true },
+    { id: 'prata', nome: 'Prata', tipo: 'Metálica', cores: ['#c9cfd8', '#ffffff', '#7d8794'], metal: true },
+    { id: 'bronze', nome: 'Bronze', tipo: 'Metálica', cores: ['#cd7f32', '#ffd0a0', '#8a4b16'], metal: true },
+    { id: 'arco', nome: 'Arco-íris', tipo: 'Arco-íris', arco: true },
+    { id: 'br', nome: 'Brasil', tipo: 'Bandeira', cores: ['#009c3b', '#009c3b', '#ffdf00', '#002776', '#ffdf00'] },
+    { id: 'pt', nome: 'Portugal', tipo: 'Bandeira', cores: ['#046a38', '#046a38', '#da291c', '#da291c', '#da291c', '#ffe900'] },
+    { id: 'ar', nome: 'Argentina', tipo: 'Bandeira', cores: ['#74acdf', '#ffffff', '#74acdf', '#f6b40e'] },
+    { id: 'it', nome: 'Itália', tipo: 'Bandeira', cores: ['#009246', '#ffffff', '#ce2b37'] },
+    { id: 'fr', nome: 'França', tipo: 'Bandeira', cores: ['#0055a4', '#ffffff', '#ef4135'] },
+    { id: 'de', nome: 'Alemanha', tipo: 'Bandeira', cores: ['#000000', '#dd0000', '#ffce00'] },
+    { id: 'jp', nome: 'Japão', tipo: 'Bandeira', cores: ['#ffffff', '#ffffff', '#bc002d', '#ffffff'] },
+    { id: 'zebra', nome: 'Listrada', tipo: 'Listrada', cores: ['#f2f4ff', '#1b1d2a'] },
+    { id: 'abelha', nome: 'Abelha', tipo: 'Listrada', cores: ['#ffd23f', '#ffd23f', '#1b1d2a'] },
+    { id: 'doce', nome: 'Doce', tipo: 'Listrada', cores: ['#ff6fae', '#ffffff'] },
   ];
   const OLHOS = [
     { id: 'normal', nome: 'Normal' }, { id: 'bravo', nome: 'Bravo' }, { id: 'sono', nome: 'Sonolento' },
@@ -8514,31 +8521,17 @@ window.Snake2 = (function () {
     return '#' + ((1 << 24) | (r << 16) | (g << 8) | bl).toString(16).slice(1);
   }
   function corGomo(sk, i, n, t) {
-    return sk.cores[0];
-  }
-  // cor única e fixa por cobra — todo o corpo usa o mesmo sprite (mais leve de desenhar).
-  function corPrincipal(sk) {
-    return sk.cores[0];
-  }
-  // cor estável (sempre a mesma, pro mesmo jogador) derivada da chave dele — usada só
-  // no contorno das cobras de jogadores de verdade, pra diferenciar uma da outra.
-  const CORES_CONTORNO_CACHE = new Map();
-  function corDoJogador(chave) {
-    let c = CORES_CONTORNO_CACHE.get(chave);
-    if (c) return c;
-    let h = 0; for (let i = 0; i < chave.length; i++) h = (h * 31 + chave.charCodeAt(i)) >>> 0;
-    c = 'hsl(' + (h % 360) + ',92%,62%)';
-    CORES_CONTORNO_CACHE.set(chave, c);
-    return c;
+    if (sk.arco) return 'hsl(' + ((i * 14 + t * 60) % 360) + ',95%,60%)';
+    if (sk.grad) { const k = n > 1 ? i / (n - 1) : 0; return mistura(sk.grad[0], sk.grad[1], k); }
+    if (sk.metal) return sk.cores[[0, 1, 0, 2][i % 4]];
+    const c = sk.cores; return c[Math.floor(i / 2) % c.length];
   }
 
   /* ======================= Configurações e salvamento ======================= */
   function chaveSave() { return 'snake2.v1.' + (eu().key || 'anon'); }
-  let S = { nick: '', skin: 'verde', olhos: 'normal', som: true, bots: 50, qualidade: 'leve', recorde: 0 };
+  let S = { nick: '', skin: 'verde', olhos: 'normal', som: true, bots: 40, qualidade: 'alta', recorde: 0 };
   function carregarSave() {
     try { S = Object.assign(S, JSON.parse(localStorage.getItem(chaveSave()) || '{}')); } catch (e) { }
-    // gráficos e cobras da máquina são padronizados pra todo mundo, não é mais escolha do jogador
-    S.qualidade = 'leve'; S.bots = 50;
     if (!S.nick) S.nick = eu().nome || 'Você';
     const r = meuRk(); if (r && r.melhor > S.recorde) S.recorde = r.melhor;
   }
@@ -8568,7 +8561,7 @@ window.Snake2 = (function () {
   /* ======================= Mundo (simulação) ======================= */
   const RAIO = 6000;          // arena de 12.000 x 12.000
   const CELULA = 160;         // grade espacial
-  const NCOMIDA = 5500;       // metade de antes — menos comida pra calcular/desenhar a cada quadro
+  const NCOMIDA = 11000;
   const SEG = 7;              // distância entre pontos do corpo
   const VEL = 150, VEL_TURBO = 310;
   const NOMES = ['Viper', 'Neon', 'Kobra', 'Zigue', 'Pixel', 'Bolt', 'Nyx', 'Ziggy', 'Lume', 'Tornado', 'Rex', 'Blitz', 'Mamba', 'Fumaça', 'Jade',
@@ -8576,10 +8569,7 @@ window.Snake2 = (function () {
     'Ninja', 'Panda', 'Sushi', 'Kiwi', 'Mango', 'Chiclete', 'Biscoito', 'Pipoca', 'Tapioca', 'Pamonha', 'Jiló', 'Paçoca', 'Cocada', 'Quindim', 'Brigadeiro',
     'Saci', 'Curupira', 'Boto', 'Iara', 'Capivara'];
   const PERFIS = ['agressivo', 'defensivo', 'estrategico', 'explorador'];
-  const CORES_COMIDA = ['#39ff88', '#2ef9ff', '#a66bff', '#ff4d5e', '#ffd23f', '#ffffff', '#3ba7ff', '#ffd76a'];
-  const COR_DOCE = CORES_COMIDA.length - 1; // último índice, reservado pro doce raro
-  const DOCE_VALOR = 18;    // bem mais que a comida normal (1 a 3)
-  const DOCE_CHANCE = 0.0035; // raro: ~1 em cada 285 espalhados pelo círculo
+  const CORES_COMIDA = ['#39ff88', '#2ef9ff', '#a66bff', '#ff4d5e', '#ffd23f', '#ffffff', '#3ba7ff'];
 
   const raioDe = m => 9 + Math.min(26, Math.sqrt(m) * 1.05);
   const compDe = m => 70 + m * 3.2;
@@ -8587,20 +8577,10 @@ window.Snake2 = (function () {
   let W = null; // mundo atual
   let proxId = 1;
 
-  // folga além da base (NCOMIDA) pra comida que "pinga" de cobras morrendo/turbo não
-  // ficar sem espaço no array e simplesmente sumir (isso causava cobra morrer sem
-  // soltar nada quando a arena já estava cheia de comida).
-  const FOLGA_COMIDA = 4000;
-
   function novoMundo(nBots, comJogador) {
-    W = { t: 0, cobras: [], fx: new Float32Array(NCOMIDA + FOLGA_COMIDA), fy: new Float32Array(NCOMIDA + FOLGA_COMIDA), fv: new Float32Array(NCOMIDA + FOLGA_COMIDA),
-      fc: new Uint8Array(NCOMIDA + FOLGA_COMIDA), fon: new Uint8Array(NCOMIDA + FOLGA_COMIDA), nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null };
-    // só uma parte nasce de cara — o resto vai pingando aos poucos (ver passoMundo),
-    // em vez de encher a arena inteira de uma vez só no começo.
-    for (let i = 0; i < Math.floor(NCOMIDA * 0.15); i++) {
-      if (Math.random() < DOCE_CHANCE) addComida(...pontoAleatorio(RAIO - 40), DOCE_VALOR, COR_DOCE, true);
-      else addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1, true);
-    }
+    W = { t: 0, cobras: [], fx: new Float32Array(NCOMIDA + 3000), fy: new Float32Array(NCOMIDA + 3000), fv: new Float32Array(NCOMIDA + 3000),
+      fc: new Uint8Array(NCOMIDA + 3000), fon: new Uint8Array(NCOMIDA + 3000), nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null };
+    for (let i = 0; i < NCOMIDA; i++) addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1, true);
     for (let i = 0; i < nBots; i++) W.cobras.push(novaCobra(null, i));
     if (comJogador) { W.eu = novaCobra({ nome: S.nick || 'Você', skin: S.skin, olhos: S.olhos }, -1); W.cobras.push(W.eu); }
   }
@@ -8638,7 +8618,7 @@ window.Snake2 = (function () {
     else if (W.nComida < W.fx.length) i = W.nComida++;
     if (i < 0) return;
     W.ativas++;
-    W.fx[i] = x; W.fy[i] = y; W.fv[i] = v; W.fc[i] = cor >= 0 ? cor : Math.floor(Math.random() * (CORES_COMIDA.length - 1)); W.fon[i] = 1;
+    W.fx[i] = x; W.fy[i] = y; W.fv[i] = v; W.fc[i] = cor >= 0 ? cor : Math.floor(Math.random() * CORES_COMIDA.length); W.fon[i] = 1;
     if (W.delta) W.delta.ops.push(i, Math.round(x), Math.round(y), Math.min(255, Math.round(v * 4)), W.fc[i]);
     const k = chaveG(x, y); let b = W.gradeC.get(k); if (!b) W.gradeC.set(k, b = []); b.push(i);
   }
@@ -8751,12 +8731,9 @@ window.Snake2 = (function () {
       const o = bateuEm(c);
       if (o) matar(c, o);
     }
-    // repõe comida aos poucos (pinga, não enche tudo de uma vez)
+    // repõe comida
     let falta = NCOMIDA - comidaAtiva();
-    for (let i = 0; i < Math.min(falta, 20); i++) {
-      if (Math.random() < DOCE_CHANCE) addComida(...pontoAleatorio(RAIO - 40), DOCE_VALOR, COR_DOCE);
-      else addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1);
-    }
+    for (let i = 0; i < Math.min(falta, 60); i++) addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1);
     for (const q of W.part) { q.t -= dt; q.x += q.vx * dt; q.y += q.vy * dt; }
     W.part = W.part.filter(q => q.t > 0);
   }
@@ -8861,30 +8838,42 @@ window.Snake2 = (function () {
   const Rede = { online: false, enviarEntrada() { entradaJogador(); } };
 
   /* ======================= Render ======================= */
-  let cv, ctx, dpr = 1, larg = 316, alt = 470, cam = { x: 0, y: 0, z: 0.62 };
+  let cv, ctx, dpr = 1, larg = 316, alt = 470, cam = { x: 0, y: 0, z: 0.62 }, fundoPadrao = null;
   const sprites = {};
-  // cobra lisa: círculo de cor sólida, sem gradiente/brilho/sombra (mais barato de
-  // gerar e de desenhar, e é exatamente a aparência "sem camada" pedida).
-  function sprite(cor, r) {
-    const k = cor + '|' + Math.round(r);
+  function sprite(cor, r, neon) {
+    const k = cor + '|' + Math.round(r) + (neon ? 'n' : '');
     if (sprites[k]) return sprites[k];
-    const R = Math.max(1, Math.round(r)), pad = 2, s = document.createElement('canvas');
+    const R = Math.round(r), pad = neon ? R : 2, s = document.createElement('canvas');
     s.width = s.height = (R + pad) * 2;
     const g = s.getContext('2d'), c = R + pad;
-    g.fillStyle = cor; g.beginPath(); g.arc(c, c, R, 0, TAU); g.fill();
+    if (neon) { g.shadowColor = cor; g.shadowBlur = R; }
+    const gr = g.createRadialGradient(c - R * 0.35, c - R * 0.35, R * 0.1, c, c, R);
+    gr.addColorStop(0, mistura(cor.startsWith('#') ? cor : '#ffffff', '#ffffff', 0.45));
+    gr.addColorStop(0.55, cor); gr.addColorStop(1, mistura(cor.startsWith('#') ? cor : '#000000', '#000000', 0.45));
+    g.fillStyle = gr; g.beginPath(); g.arc(c, c, R, 0, TAU); g.fill();
     sprites[k] = s;
     const ks = Object.keys(sprites); if (ks.length > 900) delete sprites[ks[0]];
     return s;
   }
   const brilhos = {};
-  // comida/partícula lisa: bolinha de cor sólida, sem halo/brilho.
   function brilho(cor) {
     if (brilhos[cor]) return brilhos[cor];
     const s = document.createElement('canvas'); s.width = s.height = 32;
-    const g = s.getContext('2d');
-    g.fillStyle = cor; g.beginPath(); g.arc(16, 16, 13, 0, TAU); g.fill();
+    const g = s.getContext('2d'), gr = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.25, cor); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, 32, 32);
     return brilhos[cor] = s;
   }
+  function padraoHex() {
+    const s = document.createElement('canvas'); s.width = 52; s.height = 90;
+    const g = s.getContext('2d');
+    g.fillStyle = '#0c0f17'; g.fillRect(0, 0, 52, 90);
+    g.strokeStyle = 'rgba(120,140,200,.07)'; g.lineWidth = 1.2;
+    const hex = (x, y) => { g.beginPath(); for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i + Math.PI / 6; g.lineTo(x + Math.cos(a) * 26, y + Math.sin(a) * 26); } g.closePath(); g.stroke(); };
+    hex(26, 15); hex(0, 60); hex(52, 60); hex(26, 105); hex(0, -30); hex(52, -30);
+    return g.createPattern(s, 'repeat');
+  }
+
   function ajustarCanvas() {
     cv = $('sn2-canvas'); if (!cv) return;
     ctx = cv.getContext('2d');
@@ -8893,12 +8882,12 @@ window.Snake2 = (function () {
     dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.style.width = larg + 'px'; cv.style.height = alt + 'px';
     cv.width = Math.round(larg * dpr); cv.height = Math.round(alt * dpr);
-    atualizarCanvasRect();
+    fundoPadrao = padraoHex();
   }
 
   function desenhar() {
     if (!ctx || !W) return;
-    const eu = W.eu;
+    const eu = W.eu, alta = S.qualidade === 'alta';
     if (eu && eu.vivo) {
       cam.x += (eu.x - cam.x) * 0.18; cam.y += (eu.y - cam.y) * 0.18;
       const zAlvo = Math.max(0.32, 0.64 - (raioDe(eu.massa) - 9) * 0.0105) * (larg / 316);
@@ -8906,42 +8895,31 @@ window.Snake2 = (function () {
     }
     const z = cam.z;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    // fundo liso (sem o padrão hexagonal, mais leve de desenhar)
+    // fundo hexagonal
     ctx.save();
     ctx.translate(larg / 2 - cam.x * z, alt / 2 - cam.y * z); ctx.scale(z, z);
-    ctx.fillStyle = '#0c0f17'; ctx.fillRect(cam.x - larg / 2 / z, cam.y - alt / 2 / z, larg / z, alt / z);
+    ctx.fillStyle = fundoPadrao; ctx.fillRect(cam.x - larg / 2 / z, cam.y - alt / 2 / z, larg / z, alt / z);
     // borda da arena
     ctx.strokeStyle = 'rgba(255,60,80,.55)'; ctx.lineWidth = 18 / z * z; ctx.beginPath(); ctx.arc(0, 0, RAIO, 0, TAU); ctx.stroke();
     ctx.strokeStyle = 'rgba(255,60,80,.15)'; ctx.lineWidth = 60; ctx.beginPath(); ctx.arc(0, 0, RAIO + 30, 0, TAU); ctx.stroke();
     const x0 = cam.x - larg / 2 / z - 40, x1 = cam.x + larg / 2 / z + 40, y0 = cam.y - alt / 2 / z - 40, y1 = cam.y + alt / 2 / z + 40;
-    // comida (só a visível) — sem "lighter" (mistura aditiva custa mais) e sem pulso
-    // calculado por item (eram 2 Math.sin() por comida visível, toda hora)
+    // comida (só a visível)
+    ctx.globalCompositeOperation = 'lighter';
     const g0x = Math.floor(x0 / CELULA), g1x = Math.floor(x1 / CELULA), g0y = Math.floor(y0 / CELULA), g1y = Math.floor(y1 / CELULA);
+    const pulso = W.t * 3;
     for (let gx = g0x; gx <= g1x; gx++) for (let gy = g0y; gy <= g1y; gy++) {
       const b = W.gradeC.get((gx + 500) * 2000 + (gy + 500)); if (!b) continue;
       for (const i of b) {
-        const doce = W.fc[i] === COR_DOCE;
-        const v = W.fv[i];
-        const r = doce ? 12 : (3 + Math.min(9, v * 1.4));
+        const v = W.fv[i], r = (3 + Math.min(9, v * 1.4)) * (1 + 0.12 * Math.sin(pulso + i));
         const img = brilho(CORES_COMIDA[W.fc[i]]);
         ctx.drawImage(img, W.fx[i] - r * 2, W.fy[i] - r * 2, r * 4, r * 4);
-        if (doce) { const img2 = brilho('#ffffff'); ctx.drawImage(img2, W.fx[i] - r, W.fy[i] - r, r * 2, r * 2); }
       }
     }
     for (const q of W.part) { ctx.globalAlpha = Math.max(0, q.t * 2); ctx.drawImage(brilho(q.cor.startsWith('#') ? q.cor : '#ffffff'), q.x - 8, q.y - 8, 16, 16); }
-    ctx.globalAlpha = 1;
+    ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
     // cobras (as menores por cima)
-    // a margem precisa cobrir o corpo inteiro, não só a cabeça: numa cobra gigante
-    // (corpo = compDe(massa) unidades) a cabeça pode estar bem longe da tela enquanto
-    // o meio do corpo está bem no meio da câmera — com margem fixa de 600, esse trecho
-    // sumia (e piscava, conforme a cabeça entrava/saía da margem), e dava pra bater nele
-    // sem ver. Agora a margem cresce com o tamanho do corpo de cada cobra.
-    const vis = W.cobras.filter(c => {
-      if (!c.vivo) return false;
-      const m = 600 + compDe(c.massa);
-      return c.x > x0 - m && c.x < x1 + m && c.y > y0 - m && c.y < y1 + m;
-    }).sort((a, b) => b.massa - a.massa);
-    for (const c of vis) desenharCobra(c, x0, x1, y0, y1);
+    const vis = W.cobras.filter(c => c.vivo && c.x > x0 - 600 && c.x < x1 + 600 && c.y > y0 - 600 && c.y < y1 + 600).sort((a, b) => b.massa - a.massa);
+    for (const c of vis) desenharCobra(c, x0, x1, y0, y1, alta);
     // nomes
     ctx.font = '700 ' + Math.round(12 / z) + 'px Poppins,system-ui,sans-serif'; ctx.textAlign = 'center';
     for (const c of vis) {
@@ -8953,25 +8931,18 @@ window.Snake2 = (function () {
     hudCanvas();
   }
 
-  function desenharCobra(c, x0, x1, y0, y1) {
+  function desenharCobra(c, x0, x1, y0, y1, alta) {
     const sk = skinPor(c.skin), r = raioDe(c.massa), pts = c.pts, n = pts.length / 2;
-    // segmentos um pouco mais espaçados (menos sprites desenhados por cobra, principalmente nas gigantes)
-    const passo = Math.max(1, Math.round(r * 0.6 / SEG));
-    const corFixa = corPrincipal(sk); // cobra lisa: 1 cor só, sem textura/camada/brilho
-    // cobra de jogador de verdade (eu ou outra pessoa, nunca cobra da máquina) ganha um
-    // contorno colorido, diferente por jogador, pra não confundir com outra cobra parecida
-    const chaveJog = c.chave || c.remoto || (c.jogador ? (eu().key || 'anon') : '');
-    const corContorno = chaveJog ? corDoJogador(chaveJog) : null;
-    let passoContorno = 0;
+    const turbo = c.turbo && c.massa > 14;
+    const passo = Math.max(1, Math.round(r * 0.45 / SEG));
     // do rabo para a cabeça
     for (let i = n - 1; i >= 0; i -= passo) {
       const x = pts[i * 2], y = pts[i * 2 + 1];
       if (x < x0 - r || x > x1 + r || y < y0 - r || y > y1 + r) continue;
       const k = 1 - (i / n) * 0.25;
+      const cor = corGomo(sk, Math.floor(i / passo), Math.ceil(n / passo), W.t);
       const rr = r * k;
-      // contorno desenhado só a cada 2 segmentos (ainda parece contínuo, custa metade)
-      if (corContorno && (passoContorno++ & 1) === 0) { const borda = sprite(corContorno, rr + 2.4); ctx.drawImage(borda, x - borda.width / 2, y - borda.height / 2); }
-      const img = sprite(corFixa, rr);
+      const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), rr, alta && (sk.neon || (turbo && c.jogador)));
       const s = img.width / 2;
       ctx.drawImage(img, x - s, y - s);
     }
@@ -9125,7 +9096,7 @@ window.Snake2 = (function () {
     const pts = [];
     for (let i = 0; i < n; i++) { const t = previaT * 2 - i * 0.22; pts.push([w - 40 - i * 8.5, h / 2 + Math.sin(t) * 12]); }
     const salvoCtx = ctx; ctx = g;
-    for (let i = n - 1; i >= 0; i--) { const cor = corGomo(sk, i, n, previaT); const img = sprite(cor, r * (1 - i / n * 0.25)); g.drawImage(img, pts[i][0] - img.width / 2, pts[i][1] - img.height / 2); }
+    for (let i = n - 1; i >= 0; i--) { const cor = corGomo(sk, i, n, previaT); const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), r * (1 - i / n * 0.25), sk.neon); g.drawImage(img, pts[i][0] - img.width / 2, pts[i][1] - img.height / 2); }
     const cabeca = { x: pts[0][0], y: pts[0][1], ang: Math.atan2(pts[0][1] - pts[1][1], pts[0][0] - pts[1][0]), olhos: S.olhos };
     desenharOlhos(cabeca, r);
     ctx = salvoCtx;
@@ -9154,7 +9125,14 @@ window.Snake2 = (function () {
   function jogar() {
     const nick = ($('sn2-nick').value || '').trim().slice(0, 16);
     S.nick = nick || eu().nome || 'Você'; salvar();
-    Online.entrarMundo();
+    novoMundo(S.bots, true);
+    cam.x = W.eu.x; cam.y = W.eu.y; cam.z = 0.62 * (larg / 316);
+    partida = { acc: 0, inicio: performance.now(), recordeAntes: S.recorde };
+    ENT.ang = W.eu.ang; ENT.turbo = false;
+    mostrar('jogo');
+    ajustarCanvas();
+    ligarLaco();
+    comecarRanking();
   }
 
   function fimDeJogo() {
@@ -9249,34 +9227,51 @@ window.Snake2 = (function () {
   }
 
 
-  /* ======================= Online: um mundo só, compartilhado =======================
-     Não tem mais lista de salas nem código: todo mundo que clica em JOGAR cai no
-     mesmo canal (MUNDO_COD). Usa o Supabase Realtime:
-       • canal "sn2-sala-<código fixo>" (presença + broadcast): quem está no mundo e o estado do jogo;
-       • canal "sn2-in-<código fixo>": as entradas de cada jogador. Só quem está hospedando
-         escuta, e os outros mandam sem assinar (vai por HTTP), para não repetir pra todo mundo.
-     Quem chega primeiro (ou quem assume quando quem hospedava sumiu) roda o Mundo de
-     verdade (cobras da máquina, comida, colisões) e manda ~7 quadros por segundo com a
-     cabeça de cada cobra e as mudanças da comida. Os outros desenham um espelho,
-     interpolando entre dois quadros e refazendo o rastro do corpo. */
-  const MUNDO_COD = 'MUNDO1';
-  // Sala menor (7) de propósito: no Supabase, UM broadcast conta como 1 mensagem
-  // enviada + 1 recebida POR OUVINTE (um broadcast pra 6 pessoas = 7 mensagens, não 1).
-  // Isso significa que o quadro do anfitrião (que todo mundo ouve) escala direto com
-  // o tamanho da sala: com 20 jogadores já passava sozinho do limite de 100
-  // mensagens/s do plano grátis — e é exatamente isso que causa a sensação de "delay
-  // enorme" (mensagem atrasando/se perdendo), não só o jogo pesado.
-  // Contas (pior caso, todo mundo girando sem parar) com sala de 7:
-  //   quadros:  HZ(6) × jogadores(7)                           = 42 msgs/s
-  //   entradas: (jogadores-1)(6) × 2 (1 envia + só o anfitrião ouve) × (1/ENT_MIN_S)
-  //             = 6 × 2 × (1/0.25)                              = 48 msgs/s
-  //   total ≈ 90/s — fica com folga dos 100/s, mesmo no pior caso.
-  const MAX_SALA = 7, HZ = 6;   // quadros por segundo de quem hospeda
-  const ENT_MIN_S = 0.25, ENT_ANG = 0.025, ENT_VIVO_S = 2;
+  /* ======================= Online: salas com até 6 jogadores =======================
+     Usa o Supabase Realtime, como o Bomber:
+       • canal "sn2-lobby" (presença): lista as salas abertas;
+       • canal "sn2-sala-XXXX" (presença + broadcast): quem está na sala e o estado do jogo;
+       • canal "sn2-in-XXXX": as entradas de cada jogador. Só o anfitrião escuta, e os
+         outros mandam sem assinar (vai por HTTP), para não repetir para todo mundo.
+     O anfitrião roda o Mundo (cobras da máquina, comida, colisões) e manda ~7 quadros
+     por segundo com a cabeça de cada cobra e as mudanças da comida. Os outros desenham
+     um espelho, interpolando entre dois quadros e refazendo o rastro do corpo. */
+  const MAX_SALA = 6, HZ = 6;   // quadros por segundo do anfitrião
+  // No plano grátis do Supabase o projeto aguenta 100 mensagens/s (enviadas + recebidas):
+  // uma sala cheia gasta ~36/s com os quadros e, no máximo, ~40/s com as entradas.
+  const ENT_MIN_S = 0.25, ENT_ANG = 0.06, ENT_VIVO_S = 2;
   const Online = (function () {
-    const ON = { ch: null, chIn: null, chInOuvindo: false, cod: null, host: false, membros: [], estado: 'fora', entradas: {},
+    const ON = { lobby: null, ch: null, chIn: null, cod: null, host: false, membros: [], salas: [], estado: 'fora', entradas: {},
       remotos: new Map(), ts: 0, snapT: 0, metaT: 0, envT: 0, ultimaEnt: null, ultimaEntT: 0, entrouEm: 0, semHostT: null, morto: false, avisados: new Set() };
     const meuKey = () => eu().key || 'anon';
+
+    /* ---------- lobby ---------- */
+    function abrirLobby() {
+      const c = sb(); if (ON.lobby || !c) return;
+      ON.lobby = c.channel('sn2-lobby', { config: { presence: { key: 'l-' + meuKey() } } });
+      ON.lobby.on('presence', { event: 'sync' }, () => {
+        const st = ON.lobby.presenceState(), out = [];
+        Object.values(st).forEach(arr => (arr || []).forEach(m => { if (m && m.codigo && m.host !== meuKey()) out.push(m); }));
+        ON.salas = out.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+        if (tela === 'salas') renderSalas();
+      }).subscribe(st => { if (st === 'SUBSCRIBED') anunciar(); });
+    }
+    function anunciar() {
+      if (!ON.lobby) return;
+      try {
+        if (ON.host && ON.cod) ON.lobby.track({ codigo: ON.cod, nome: S.nick || eu().nome, host: meuKey(), n: Math.max(1, ON.membros.length), estado: ON.estado, ts: ON.ts });
+        else ON.lobby.untrack();
+      } catch (e) { }
+    }
+    function renderSalas() {
+      const el = $('sn2-lista'); if (!el) return;
+      if (!ON.salas.length) { el.innerHTML = '<div class="sn2-vazio">Nenhuma sala aberta agora.<br>Crie uma e chame os amigos!</div>'; return; }
+      el.innerHTML = ON.salas.map(r => {
+        const cheia = (r.n || 1) >= MAX_SALA;
+        return `<button type="button" class="sn2-sala-item${cheia ? ' cheia' : ''}" data-c="${esc(r.codigo)}" ${cheia ? 'disabled' : ''}><b>${esc(r.codigo)}</b><span>${esc(r.nome || '?')}</span><em>${r.n || 1}/${MAX_SALA}${r.estado === 'jogo' ? ' · jogando' : ''}</em></button>`;
+      }).join('');
+      el.querySelectorAll('.sn2-sala-item').forEach(b => b.onclick = () => entrar(b.dataset.c));
+    }
 
     /* ---------- sala ---------- */
     function abrirCanal(cod) {
@@ -9287,15 +9282,7 @@ window.Snake2 = (function () {
       ch.on('presence', { event: 'sync' }, () => { if (ON.ch === ch) presenca(); });
       ch.subscribe(st => { if (st === 'SUBSCRIBED' && ON.ch === ch) track(); });
       ON.chIn = c.channel('sn2-in-' + cod, { config: { broadcast: { self: false } } });
-      ON.chInOuvindo = false;
-      if (ON.host) ouvirEntradas(); // raro: só quando reabro o canal já sabendo que sou quem hospeda
-    }
-    // liga a escuta das entradas dos outros jogadores (só precisa rodar uma vez por quem hospeda)
-    function ouvirEntradas() {
-      if (ON.chInOuvindo || !ON.chIn) return;
-      ON.chInOuvindo = true;
-      ON.chIn.on('broadcast', { event: 'i' }, ({ payload }) => receberEntrada(payload));
-      ON.chIn.subscribe();
+      if (ON.host) { ON.chIn.on('broadcast', { event: 'i' }, ({ payload }) => receberEntrada(payload)); ON.chIn.subscribe(); }
     }
     function track() { try { ON.ch.track({ nome: S.nick || eu().nome, skin: S.skin, olhos: S.olhos, host: ON.host, ts: ON.ts }); } catch (e) { } }
     function enviar(m) { if (ON.ch) { try { ON.ch.send({ type: 'broadcast', event: 'm', payload: m }); } catch (e) { } } }
@@ -9308,7 +9295,6 @@ window.Snake2 = (function () {
     }
     function sairCanal() {
       clearTimeout(ON.semHostT); ON.semHostT = null;
-      ON.chInOuvindo = false;
       const c = sb();
       for (const k of ['ch', 'chIn']) { if (ON[k] && c) { try { c.removeChannel(ON[k]); } catch (e) { } } ON[k] = null; }
     }
@@ -9318,22 +9304,13 @@ window.Snake2 = (function () {
       const host = ON.membros.find(m => m.host);
       if (!ON.host) {
         if (!host) {
-          // ninguém hospedando agora (mundo começando do zero, ou quem hospedava sumiu):
-          // espera um instante pra dar tempo de um anfitrião de verdade aparecer, e só o
-          // jogador mais antigo na sala assume — pra ninguém virar anfitrião em dobro.
-          if (!ON.semHostT) ON.semHostT = setTimeout(() => {
-            ON.semHostT = null;
-            if (ON.membros.some(m => m.host)) return;
-            const maisAntigo = ON.membros[0];
-            if (maisAntigo && maisAntigo.key === meuKey()) virarHost();
-            // se não for eu, só espero: quem foi escolhido anuncia host:true e eu vejo no próximo sync
-          }, 1200);
+          if (!ON.semHostT) ON.semHostT = setTimeout(() => { ON.semHostT = null; if (!ON.membros.some(m => m.host)) sairSala(Date.now() - ON.entrouEm < 6000 ? 'Sala não encontrada' : 'O anfitrião saiu da sala'); }, 3500);
         } else { clearTimeout(ON.semHostT); ON.semHostT = null; }
         const pos = ON.membros.findIndex(m => m.key === meuKey());
-        if (pos >= MAX_SALA) return sairSala('O mundo está cheio agora (máximo de ' + MAX_SALA + '); tenta de novo em instantes.');
+        if (pos >= MAX_SALA) return sairSala('Sala cheia (máximo de 6)');
       } else {
         if (W && W.delta) {
-          // quem saiu sai da arena; quem chegou entra
+          // quem saiu da sala sai da arena; quem chegou no meio entra
           for (const [k, c] of ON.remotos) if (!ON.membros.some(m => m.key === k)) { if (c.vivo) matar(c, null); W.cobras = W.cobras.filter(x => x !== c); ON.remotos.delete(k); }
           ON.membros.slice(0, MAX_SALA).forEach(m => {
             if (m.key === meuKey() || ON.remotos.has(m.key)) return;
@@ -9341,70 +9318,66 @@ window.Snake2 = (function () {
             enviar({ t: 'inicio', para: m.key }); enviarComida(); enviarMeta();
           });
         }
+        anunciar();
       }
+      if (tela === 'sala') renderSala();
     }
-    function entrarMundo() {
+    function renderSala() {
+      $('sn2-sala-cod').textContent = ON.cod || '----';
+      $('sn2-sala-n').textContent = Math.min(ON.membros.length, MAX_SALA) + '/' + MAX_SALA;
+      $('sn2-membros').innerHTML = ON.membros.slice(0, MAX_SALA).map(m => {
+        const sk = skinPor(m.skin), cores = sk.arco ? ['#ff4d5e', '#ffd23f', '#36e27b', '#3ba7ff'] : sk.grad || sk.cores;
+        return `<div class="sn2-membro"><i style="background:linear-gradient(90deg,${cores.join(',')}${cores.length === 1 ? ',' + cores[0] : ''})"></i>${esc(m.nome)}${m.key === meuKey() ? ' (você)' : ''}${m.host ? '<small>ANFITRIÃO</small>' : ''}</div>`;
+      }).join('');
+      $('sn2-iniciar').classList.toggle('hidden', !ON.host);
+      $('sn2-sala-info').textContent = ON.host
+        ? 'Você é o anfitrião: inicie quando quiser. As vagas vazias viram cobras da máquina, e quem chegar depois entra direto na arena.'
+        : ON.estado === 'jogo' ? 'Partida em andamento: você entra na arena em instantes.' : 'Esperando o anfitrião iniciar a partida...';
+    }
+    function codigoNovo() { const L = 'ABCDEFGHJKLMNPQRSTUVWXYZ'; let c = ''; for (let i = 0; i < 4; i++) c += L[Math.floor(Math.random() * L.length)]; return c; }
+    function criar() {
       if (!sb()) return toast('Sem conexão com o servidor.', 'err');
       sairSala();
-      Object.assign(ON, { cod: MUNDO_COD, host: false, ts: Date.now(), estado: 'sala', membros: [], entradas: {}, remotos: new Map(), entrouEm: Date.now(), chInOuvindo: false });
-      abrirCanal(MUNDO_COD);
-      mostrar('jogo'); ajustarCanvas(); ligarLaco();
+      abrirLobby();
+      Object.assign(ON, { cod: codigoNovo(), host: true, ts: Date.now(), estado: 'sala', membros: [], entradas: {}, remotos: new Map() });
+      abrirCanal(ON.cod);
+      anunciar();
+      mostrar('sala'); renderSala();
+    }
+    function entrar(cod) {
+      cod = String(cod || ($('sn2-cod') && $('sn2-cod').value) || '').trim().toUpperCase();
+      if (!/^[A-Z]{4}$/.test(cod)) return toast('Digite o código de 4 letras da sala.', 'err');
+      const r = ON.salas.find(x => x.codigo === cod);
+      if (r && (r.n || 1) >= MAX_SALA) return toast('Essa sala está cheia (máximo de 6).', 'err');
+      sairSala();
+      Object.assign(ON, { cod, host: false, ts: Date.now(), estado: r && r.estado === 'jogo' ? 'jogo' : 'sala', membros: [], entrouEm: Date.now() });
+      abrirCanal(cod);
+      mostrar('sala'); renderSala();
     }
     function sairSala(msg) {
       const estava = !!ON.cod;
       sairCanal();
+      const eraHost = ON.host;
       Object.assign(ON, { cod: null, host: false, membros: [], estado: 'fora', entradas: {}, remotos: new Map(), morto: false });
+      if (eraHost) anunciar();
       if (W && (W.espelho || W.delta)) W = null;
       if (msg) toast(msg, 'err');
-      if (estava && document.body.dataset.tela === 'sn2' && tela === 'jogo') mostrar('menu');
+      if (estava && document.body.dataset.tela === 'sn2' && (tela === 'sala' || tela === 'jogo')) mostrar('salas');
     }
 
     /* ---------- anfitrião ---------- */
-    // alguém precisa rodar o Mundo de verdade: quem entra primeiro, ou quem assume quando
-    // quem hospedava sumiu (ver presenca() acima). Sempre que der, continua o mundo de
-    // onde estava, pros outros não verem a partida reiniciar do nada.
-    function virarHost() {
-      ON.host = true;
-      ouvirEntradas();
-      const espelho = W && W.espelho ? W : null;
-      if (espelho) assumirMundo(espelho);
-      else { novoMundo(Math.min(S.bots, 30), true); W.delta = { ops: [] }; }
+    function iniciar() {
+      if (!ON.host) return;
+      novoMundo(Math.min(S.bots, 30), true);
+      W.delta = { ops: [] };
       ON.remotos = new Map();
-      ON.membros.filter(m => m.key !== meuKey()).forEach(m => {
-        const existente = W.cobras.find(c => c.remoto === m.key);
-        if (existente) ON.remotos.set(m.key, existente); else criarRemoto(m);
-      });
-      ON.estado = 'jogo';
+      ON.membros.slice(0, MAX_SALA).forEach(m => { if (m.key !== meuKey()) criarRemoto(m); });
+      ON.estado = 'jogo'; anunciar();
       cam.x = W.eu.x; cam.y = W.eu.y;
-      if (!partida || !partida.inicio) partida = { acc: 0, inicio: performance.now() };
-      ENT.ang = W.eu.ang; ENT.turbo = !!(W.eu && W.eu.turbo);
+      partida = { acc: 0, inicio: performance.now() };
+      ENT.ang = W.eu.ang; ENT.turbo = false;
       mostrar('jogo'); ajustarCanvas(); ligarLaco(); comecarRanking();
       enviar({ t: 'inicio' }); enviarComida(); enviarMeta();
-    }
-    // reconstrói um mundo de verdade (com física) a partir do último espelho que eu tinha,
-    // pra continuar a partida pros outros em vez de reiniciar tudo do zero.
-    function assumirMundo(E) {
-      W = {
-        t: E.t, cobras: [], fx: E.fx, fy: E.fy, fv: E.fv, fc: E.fc, fon: E.fon,
-        nComida: E.nComida, ativas: E.ativas, livres: E.livres, gradeC: E.gradeC,
-        gradeCorpo: new Map(), part: [], eu: null, delta: { ops: [] },
-      };
-      for (const c of E.cobras) {
-        const meta = E.meta && E.meta.get(c.id);
-        const chave = meta ? meta.chave : (c.jogador ? meuKey() : '');
-        const souEu = !!chave && chave === meuKey();
-        const nc = {
-          id: c.id, nome: c.nome, skin: c.skin, olhos: c.olhos, x: c.x, y: c.y, ang: c.ang, alvo: c.ang,
-          turbo: !!c.turbo, massa: c.massa, maxMassa: Math.max(c.massa, c.maxMassa || c.massa), vivo: c.vivo,
-          abates: 0, inicio: W.t, gotejo: 0, pts: c.pts.slice(), jogador: souEu,
-          ia: chave ? null : { perfil: PERFIS[Math.floor(Math.random() * PERFIS.length)], pensa: Math.random() * 0.2, alvoX: 0, alvoY: 0, foco: null },
-        };
-        if (chave && !souEu) { nc.remoto = chave; nc.metaV = meta.v || 1; nc.inicioMs = performance.now(); }
-        if (souEu) W.eu = nc;
-        W.cobras.push(nc);
-      }
-      if (!W.eu) { W.eu = novaCobra({ nome: S.nick || 'Você', skin: S.skin, olhos: S.olhos }, -1); W.cobras.push(W.eu); }
-      proxId = Math.max(proxId, 1, ...W.cobras.map(c => c.id + 1));
     }
     function criarRemoto(m) {
       const c = novaCobra({ nome: m.nome || '?', skin: m.skin, olhos: m.olhos }, -1);
@@ -9466,10 +9439,11 @@ window.Snake2 = (function () {
         case 'q': if (W && W.espelho) aplicarQuadro(m); break;
         case 'morreu': if (m.k === meuKey() && W && W.espelho) morri(m); break;
         case 'abate': if (m.k === meuKey()) { SOM.abate(); hudAbate(m.nome); } break;
+        case 'fim': if (W && W.espelho) { W = null; ON.estado = 'sala'; mostrar('sala'); renderSala(); toast('O anfitrião encerrou a partida'); } break;
       }
     }
     function espelho() {
-      const N = NCOMIDA + FOLGA_COMIDA;
+      const N = NCOMIDA + 3000;
       return { espelho: true, t: 0, cobras: [], mapa: new Map(), fx: new Float32Array(N), fy: new Float32Array(N), fv: new Float32Array(N), fc: new Uint8Array(N), fon: new Uint8Array(N),
         nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null, buf: [], meta: new Map() };
     }
@@ -9532,10 +9506,8 @@ window.Snake2 = (function () {
     function passoCliente(dt) {
       W.t += dt;
       const buf = W.buf; if (!buf.length) return;
-      // desenha um pouco no passado, pra sempre ter dois quadros prontos pra interpolar
-      // entre eles (margem reduzida: menos atraso visual, levemente mais risco de
-      // "soluço" se uma mensagem chegar atrasada, mas isso é raro)
-      const alvo = performance.now() - 1000 / HZ * 1.15;
+      // desenha ~230 ms no passado, para sempre ter dois quadros para interpolar
+      const alvo = performance.now() - 1000 / HZ * 1.4;
       let a = buf[0], b = buf[0];
       for (let i = 0; i < buf.length; i++) { if (buf[i].t <= alvo) a = buf[i]; if (buf[i].t >= alvo) { b = buf[i]; break; } b = buf[i]; }
       const k = b === a || b.t === a.t ? 1 : Math.max(0, Math.min(1, (alvo - a.t) / (b.t - a.t)));
@@ -9596,21 +9568,30 @@ window.Snake2 = (function () {
       }
       comecarRanking();
     }
+    function encerrar() {
+      if (!ON.host) return sairSala();
+      enviar({ t: 'fim' });
+      W = null; ON.estado = 'sala'; ON.remotos = new Map(); anunciar();
+      mostrar('sala'); renderSala();
+    }
+
     return {
       naSala: () => !!ON.cod, ehHost: () => ON.host, estado: () => ON.estado, entrada: k => ON.entradas[k],
-      entrarMundo, sairSala, passoAnfitriao, passoCliente,
-      morreuRemoto, abateRemoto, renascer, _on: ON,
+      abrirLobby, renderSalas, renderSala, criar, entrar, sairSala, iniciar, passoAnfitriao, passoCliente,
+      morreuRemoto, abateRemoto, renascer, encerrar, _on: ON,
     };
   })();
 
   /* ======================= UI ======================= */
   function mostrar(qual) {
     tela = qual;
-    ['menu', 'skins', 'config', 'jogo'].forEach(t => { const el = $('sn2-' + t); if (el) el.classList.toggle('hidden', t !== qual); });
+    ['menu', 'skins', 'config', 'salas', 'sala', 'jogo'].forEach(t => { const el = $('sn2-' + t); if (el) el.classList.toggle('hidden', t !== qual); });
     $('sn2-fim').classList.add('hidden');
     if (qual === 'menu') { menuInfo(); if (!menuAnim) menuAnim = { t: 0, cobras: [0, 1, 2, 3].map(i => ({ skin: SKINS[(i * 5 + 2) % SKINS.length].id, x: i * 90, y: 40 + i * 38, v: 1 + i * 0.2, f: i })) }; ligarLaco(); }
     if (qual === 'skins') { montarSkins(); ligarLaco(); }
     if (qual === 'config') montarConfig();
+    if (qual === 'salas') { Online.abrirLobby(); Online.renderSalas(); }
+    if (qual === 'sala') Online.renderSala();
   }
   function menuInfo() {
     if ($('sn2-recorde')) $('sn2-recorde').textContent = fmt(S.recorde);
@@ -9631,19 +9612,14 @@ window.Snake2 = (function () {
   }
   function montarConfig() {
     $('sn2-cfg-som').textContent = S.som ? 'Ligado' : 'Desligado';
+    $('sn2-cfg-qual').textContent = S.qualidade === 'alta' ? 'Alta' : 'Leve';
+    document.querySelectorAll('#sn2-cfg-bots button').forEach(b => b.classList.toggle('on', +b.dataset.n === S.bots));
   }
 
   /* ---------- entrada ---------- */
   function ativo() { return document.body.dataset.tela === 'sn2' && tela === 'jogo' && W && W.eu && W.eu.vivo; }
-  // getBoundingClientRect() força o navegador a recalcular o layout da página toda
-  // vez que é chamado — chamar isso a cada movimento do mouse (que dispara dezenas
-  // de eventos por segundo) é um dos motivos do "atraso" ao mexer o mouse. Agora o
-  // retângulo do canvas só é recalculado quando ele muda de verdade (resize/scroll).
-  let canvasRect = null;
-  function atualizarCanvasRect() { if (cv) canvasRect = cv.getBoundingClientRect(); }
   function apontar(cx, cy) {
-    if (!canvasRect) atualizarCanvasRect();
-    const r = canvasRect;
+    const r = cv.getBoundingClientRect();
     const x = (cx - r.left) / r.width * larg, y = (cy - r.top) / r.height * alt;
     // a cabeça fica no centro da tela
     ENT.ang = Math.atan2(y - alt / 2, x - larg / 2);
@@ -9651,7 +9627,6 @@ window.Snake2 = (function () {
   function ligarEntrada() {
     const c = $('sn2-canvas');
     c.addEventListener('mousemove', e => { if (ativo()) apontar(e.clientX, e.clientY); });
-    window.addEventListener('scroll', atualizarCanvasRect, { passive: true, capture: true });
     c.addEventListener('mousedown', e => { if (ativo() && e.button === 0) { ENT.turbo = true; SOM.turbo(); } });
     window.addEventListener('mouseup', () => { ENT.turbo = false; });
     c.addEventListener('touchstart', e => {
@@ -9708,11 +9683,14 @@ window.Snake2 = (function () {
   return {
     abrir, fechar, rank, recarregar: carregarRanking, jogar,
     menu() { if (Online.naSala()) Online.sairSala(); else if (tela === 'jogo' && W && W.eu && W.eu.vivo) matar(W.eu, null); W = null; mostrar('menu'); },
-    sairSala: () => { Online.sairSala(); mostrar('menu'); },
+    salas() { mostrar('salas'); }, criar: () => Online.criar(), entrar: c => Online.entrar(c), sairSala: () => { Online.sairSala(); mostrar('salas'); },
+    iniciarOnline: () => Online.iniciar(),
     deNovo() { if (Online.naSala()) Online.renascer(); else jogar(); },
-    sairDoJogo() { Online.sairSala(); mostrar('menu'); },
+    sairDoJogo() { if (Online.naSala()) { if (Online.ehHost()) Online.encerrar(); else { Online.sairSala(); mostrar('salas'); } } else { W = null; mostrar('menu'); } },
     skins() { mostrar('skins'); }, config() { mostrar('config'); },
     som() { S.som = !S.som; salvar(); montarConfig(); },
+    qualidade() { S.qualidade = S.qualidade === 'alta' ? 'leve' : 'alta'; salvar(); montarConfig(); },
+    bots(n) { S.bots = n; salvar(); montarConfig(); },
     chip() { const m = meuRk(); return m && m.melhor ? fmt(m.melhor) : ''; },
     _teste: { mundo: () => W, passoMundo, novoMundo, ENT, S: () => S, raioDe, compDe, online: () => Online._on },
   };

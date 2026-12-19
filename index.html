@@ -8479,7 +8479,8 @@ window.Snake2 = (function () {
   const angDif = (a, b) => { let d = (b - a) % TAU; if (d > Math.PI) d -= TAU; if (d < -Math.PI) d += TAU; return d; };
 
   /* ======================= Skins ======================= */
-  // Cada skin é uma função (índice do gomo) → cor. Bandeiras são faixas de cores.
+  // Paleta simples e padronizada: 20 cores sólidas, sem degradê, neon, metal,
+  // bandeira, listra ou arco-íris — mais leve de desenhar (1 cor só por cobra).
   const SKINS = [
     { id: 'verde', nome: 'Verde', tipo: 'Sólida', cores: ['#36e27b'] },
     { id: 'azul', nome: 'Azul', tipo: 'Sólida', cores: ['#3ba7ff'] },
@@ -8487,26 +8488,20 @@ window.Snake2 = (function () {
     { id: 'vermelho', nome: 'Vermelho', tipo: 'Sólida', cores: ['#ff4d5e'] },
     { id: 'amarelo', nome: 'Amarelo', tipo: 'Sólida', cores: ['#ffd23f'] },
     { id: 'branco', nome: 'Branco', tipo: 'Sólida', cores: ['#f2f4ff'] },
-    { id: 'oceano', nome: 'Oceano', tipo: 'Degradê', grad: ['#00e0ff', '#3b5bff'] },
-    { id: 'fogo', nome: 'Fogo', tipo: 'Degradê', grad: ['#ffe14d', '#ff3d2e'] },
-    { id: 'aurora', nome: 'Aurora', tipo: 'Degradê', grad: ['#36e27b', '#a66bff'] },
-    { id: 'neonv', nome: 'Neon verde', tipo: 'Neon', cores: ['#39ff88'], neon: true },
-    { id: 'neonr', nome: 'Neon rosa', tipo: 'Neon', cores: ['#ff3df2'], neon: true },
-    { id: 'neona', nome: 'Neon azul', tipo: 'Neon', cores: ['#2ef9ff'], neon: true },
-    { id: 'ouro', nome: 'Ouro', tipo: 'Metálica', cores: ['#f5c542', '#fff1b8', '#b8860b'], metal: true },
-    { id: 'prata', nome: 'Prata', tipo: 'Metálica', cores: ['#c9cfd8', '#ffffff', '#7d8794'], metal: true },
-    { id: 'bronze', nome: 'Bronze', tipo: 'Metálica', cores: ['#cd7f32', '#ffd0a0', '#8a4b16'], metal: true },
-    { id: 'arco', nome: 'Arco-íris', tipo: 'Arco-íris', arco: true },
-    { id: 'br', nome: 'Brasil', tipo: 'Bandeira', cores: ['#009c3b', '#009c3b', '#ffdf00', '#002776', '#ffdf00'] },
-    { id: 'pt', nome: 'Portugal', tipo: 'Bandeira', cores: ['#046a38', '#046a38', '#da291c', '#da291c', '#da291c', '#ffe900'] },
-    { id: 'ar', nome: 'Argentina', tipo: 'Bandeira', cores: ['#74acdf', '#ffffff', '#74acdf', '#f6b40e'] },
-    { id: 'it', nome: 'Itália', tipo: 'Bandeira', cores: ['#009246', '#ffffff', '#ce2b37'] },
-    { id: 'fr', nome: 'França', tipo: 'Bandeira', cores: ['#0055a4', '#ffffff', '#ef4135'] },
-    { id: 'de', nome: 'Alemanha', tipo: 'Bandeira', cores: ['#000000', '#dd0000', '#ffce00'] },
-    { id: 'jp', nome: 'Japão', tipo: 'Bandeira', cores: ['#ffffff', '#ffffff', '#bc002d', '#ffffff'] },
-    { id: 'zebra', nome: 'Listrada', tipo: 'Listrada', cores: ['#f2f4ff', '#1b1d2a'] },
-    { id: 'abelha', nome: 'Abelha', tipo: 'Listrada', cores: ['#ffd23f', '#ffd23f', '#1b1d2a'] },
-    { id: 'doce', nome: 'Doce', tipo: 'Listrada', cores: ['#ff6fae', '#ffffff'] },
+    { id: 'laranja', nome: 'Laranja', tipo: 'Sólida', cores: ['#ff9640'] },
+    { id: 'rosa', nome: 'Rosa', tipo: 'Sólida', cores: ['#ff6fae'] },
+    { id: 'ciano', nome: 'Ciano', tipo: 'Sólida', cores: ['#2ef9ff'] },
+    { id: 'limao', nome: 'Limão', tipo: 'Sólida', cores: ['#aef23f'] },
+    { id: 'indigo', nome: 'Índigo', tipo: 'Sólida', cores: ['#5b6bff'] },
+    { id: 'coral', nome: 'Coral', tipo: 'Sólida', cores: ['#ff7a5c'] },
+    { id: 'turquesa', nome: 'Turquesa', tipo: 'Sólida', cores: ['#2fe0c0'] },
+    { id: 'violeta', nome: 'Violeta', tipo: 'Sólida', cores: ['#c060ff'] },
+    { id: 'ouro', nome: 'Ouro', tipo: 'Sólida', cores: ['#f5c542'] },
+    { id: 'cinza', nome: 'Cinza', tipo: 'Sólida', cores: ['#aab2c0'] },
+    { id: 'marrom', nome: 'Marrom', tipo: 'Sólida', cores: ['#b07a4a'] },
+    { id: 'salmao', nome: 'Salmão', tipo: 'Sólida', cores: ['#ff8fa3'] },
+    { id: 'petroleo', nome: 'Petróleo', tipo: 'Sólida', cores: ['#2a8f9d'] },
+    { id: 'grafite', nome: 'Grafite', tipo: 'Sólida', cores: ['#5a6072'] },
   ];
   const OLHOS = [
     { id: 'normal', nome: 'Normal' }, { id: 'bravo', nome: 'Bravo' }, { id: 'sono', nome: 'Sonolento' },
@@ -8519,15 +8514,11 @@ window.Snake2 = (function () {
     return '#' + ((1 << 24) | (r << 16) | (g << 8) | bl).toString(16).slice(1);
   }
   function corGomo(sk, i, n, t) {
-    if (sk.arco) return 'hsl(' + ((i * 14 + t * 60) % 360) + ',95%,60%)';
-    if (sk.grad) { const k = n > 1 ? i / (n - 1) : 0; return mistura(sk.grad[0], sk.grad[1], k); }
-    if (sk.metal) return sk.cores[[0, 1, 0, 2][i % 4]];
-    const c = sk.cores; return c[Math.floor(i / 2) % c.length];
+    return sk.cores[0];
   }
+  // cor única e fixa por cobra — todo o corpo usa o mesmo sprite (mais leve de desenhar).
   function corPrincipal(sk) {
-    if (sk.grad) return sk.grad[0];
-    if (sk.cores) return sk.cores[0];
-    return '#4caf50';
+    return sk.cores[0];
   }
   // cor estável (sempre a mesma, pro mesmo jogador) derivada da chave dele — usada só
   // no contorno das cobras de jogadores de verdade, pra diferenciar uma da outra.
@@ -8577,7 +8568,7 @@ window.Snake2 = (function () {
   /* ======================= Mundo (simulação) ======================= */
   const RAIO = 6000;          // arena de 12.000 x 12.000
   const CELULA = 160;         // grade espacial
-  const NCOMIDA = 11000;
+  const NCOMIDA = 5500;       // metade de antes — menos comida pra calcular/desenhar a cada quadro
   const SEG = 7;              // distância entre pontos do corpo
   const VEL = 150, VEL_TURBO = 310;
   const NOMES = ['Viper', 'Neon', 'Kobra', 'Zigue', 'Pixel', 'Bolt', 'Nyx', 'Ziggy', 'Lume', 'Tornado', 'Rex', 'Blitz', 'Mamba', 'Fumaça', 'Jade',
@@ -8596,10 +8587,17 @@ window.Snake2 = (function () {
   let W = null; // mundo atual
   let proxId = 1;
 
+  // folga além da base (NCOMIDA) pra comida que "pinga" de cobras morrendo/turbo não
+  // ficar sem espaço no array e simplesmente sumir (isso causava cobra morrer sem
+  // soltar nada quando a arena já estava cheia de comida).
+  const FOLGA_COMIDA = 4000;
+
   function novoMundo(nBots, comJogador) {
-    W = { t: 0, cobras: [], fx: new Float32Array(NCOMIDA + 3000), fy: new Float32Array(NCOMIDA + 3000), fv: new Float32Array(NCOMIDA + 3000),
-      fc: new Uint8Array(NCOMIDA + 3000), fon: new Uint8Array(NCOMIDA + 3000), nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null };
-    for (let i = 0; i < NCOMIDA; i++) {
+    W = { t: 0, cobras: [], fx: new Float32Array(NCOMIDA + FOLGA_COMIDA), fy: new Float32Array(NCOMIDA + FOLGA_COMIDA), fv: new Float32Array(NCOMIDA + FOLGA_COMIDA),
+      fc: new Uint8Array(NCOMIDA + FOLGA_COMIDA), fon: new Uint8Array(NCOMIDA + FOLGA_COMIDA), nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null };
+    // só uma parte nasce de cara — o resto vai pingando aos poucos (ver passoMundo),
+    // em vez de encher a arena inteira de uma vez só no começo.
+    for (let i = 0; i < Math.floor(NCOMIDA * 0.15); i++) {
       if (Math.random() < DOCE_CHANCE) addComida(...pontoAleatorio(RAIO - 40), DOCE_VALOR, COR_DOCE, true);
       else addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1, true);
     }
@@ -8753,9 +8751,9 @@ window.Snake2 = (function () {
       const o = bateuEm(c);
       if (o) matar(c, o);
     }
-    // repõe comida
+    // repõe comida aos poucos (pinga, não enche tudo de uma vez)
     let falta = NCOMIDA - comidaAtiva();
-    for (let i = 0; i < Math.min(falta, 60); i++) {
+    for (let i = 0; i < Math.min(falta, 20); i++) {
       if (Math.random() < DOCE_CHANCE) addComida(...pontoAleatorio(RAIO - 40), DOCE_VALOR, COR_DOCE);
       else addComida(...pontoAleatorio(RAIO - 40), 1 + Math.floor(Math.random() * 3), -1);
     }
@@ -8863,42 +8861,30 @@ window.Snake2 = (function () {
   const Rede = { online: false, enviarEntrada() { entradaJogador(); } };
 
   /* ======================= Render ======================= */
-  let cv, ctx, dpr = 1, larg = 316, alt = 470, cam = { x: 0, y: 0, z: 0.62 }, fundoPadrao = null;
+  let cv, ctx, dpr = 1, larg = 316, alt = 470, cam = { x: 0, y: 0, z: 0.62 };
   const sprites = {};
-  function sprite(cor, r, neon) {
-    const k = cor + '|' + Math.round(r) + (neon ? 'n' : '');
+  // cobra lisa: círculo de cor sólida, sem gradiente/brilho/sombra (mais barato de
+  // gerar e de desenhar, e é exatamente a aparência "sem camada" pedida).
+  function sprite(cor, r) {
+    const k = cor + '|' + Math.round(r);
     if (sprites[k]) return sprites[k];
-    const R = Math.round(r), pad = neon ? R : 2, s = document.createElement('canvas');
+    const R = Math.max(1, Math.round(r)), pad = 2, s = document.createElement('canvas');
     s.width = s.height = (R + pad) * 2;
     const g = s.getContext('2d'), c = R + pad;
-    if (neon) { g.shadowColor = cor; g.shadowBlur = R; }
-    const gr = g.createRadialGradient(c - R * 0.35, c - R * 0.35, R * 0.1, c, c, R);
-    gr.addColorStop(0, mistura(cor.startsWith('#') ? cor : '#ffffff', '#ffffff', 0.45));
-    gr.addColorStop(0.55, cor); gr.addColorStop(1, mistura(cor.startsWith('#') ? cor : '#000000', '#000000', 0.45));
-    g.fillStyle = gr; g.beginPath(); g.arc(c, c, R, 0, TAU); g.fill();
+    g.fillStyle = cor; g.beginPath(); g.arc(c, c, R, 0, TAU); g.fill();
     sprites[k] = s;
     const ks = Object.keys(sprites); if (ks.length > 900) delete sprites[ks[0]];
     return s;
   }
   const brilhos = {};
+  // comida/partícula lisa: bolinha de cor sólida, sem halo/brilho.
   function brilho(cor) {
     if (brilhos[cor]) return brilhos[cor];
     const s = document.createElement('canvas'); s.width = s.height = 32;
-    const g = s.getContext('2d'), gr = g.createRadialGradient(16, 16, 0, 16, 16, 16);
-    gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.25, cor); gr.addColorStop(1, 'rgba(0,0,0,0)');
-    g.fillStyle = gr; g.fillRect(0, 0, 32, 32);
+    const g = s.getContext('2d');
+    g.fillStyle = cor; g.beginPath(); g.arc(16, 16, 13, 0, TAU); g.fill();
     return brilhos[cor] = s;
   }
-  function padraoHex() {
-    const s = document.createElement('canvas'); s.width = 52; s.height = 90;
-    const g = s.getContext('2d');
-    g.fillStyle = '#0c0f17'; g.fillRect(0, 0, 52, 90);
-    g.strokeStyle = 'rgba(120,140,200,.07)'; g.lineWidth = 1.2;
-    const hex = (x, y) => { g.beginPath(); for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i + Math.PI / 6; g.lineTo(x + Math.cos(a) * 26, y + Math.sin(a) * 26); } g.closePath(); g.stroke(); };
-    hex(26, 15); hex(0, 60); hex(52, 60); hex(26, 105); hex(0, -30); hex(52, -30);
-    return g.createPattern(s, 'repeat');
-  }
-
   function ajustarCanvas() {
     cv = $('sn2-canvas'); if (!cv) return;
     ctx = cv.getContext('2d');
@@ -8907,12 +8893,11 @@ window.Snake2 = (function () {
     dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.style.width = larg + 'px'; cv.style.height = alt + 'px';
     cv.width = Math.round(larg * dpr); cv.height = Math.round(alt * dpr);
-    fundoPadrao = padraoHex();
   }
 
   function desenhar() {
     if (!ctx || !W) return;
-    const eu = W.eu, alta = S.qualidade === 'alta';
+    const eu = W.eu;
     if (eu && eu.vivo) {
       cam.x += (eu.x - cam.x) * 0.18; cam.y += (eu.y - cam.y) * 0.18;
       const zAlvo = Math.max(0.32, 0.64 - (raioDe(eu.massa) - 9) * 0.0105) * (larg / 316);
@@ -8920,10 +8905,10 @@ window.Snake2 = (function () {
     }
     const z = cam.z;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    // fundo hexagonal
+    // fundo liso (sem o padrão hexagonal, mais leve de desenhar)
     ctx.save();
     ctx.translate(larg / 2 - cam.x * z, alt / 2 - cam.y * z); ctx.scale(z, z);
-    ctx.fillStyle = fundoPadrao; ctx.fillRect(cam.x - larg / 2 / z, cam.y - alt / 2 / z, larg / z, alt / z);
+    ctx.fillStyle = '#0c0f17'; ctx.fillRect(cam.x - larg / 2 / z, cam.y - alt / 2 / z, larg / z, alt / z);
     // borda da arena
     ctx.strokeStyle = 'rgba(255,60,80,.55)'; ctx.lineWidth = 18 / z * z; ctx.beginPath(); ctx.arc(0, 0, RAIO, 0, TAU); ctx.stroke();
     ctx.strokeStyle = 'rgba(255,60,80,.15)'; ctx.lineWidth = 60; ctx.beginPath(); ctx.arc(0, 0, RAIO + 30, 0, TAU); ctx.stroke();
@@ -8945,8 +8930,17 @@ window.Snake2 = (function () {
     for (const q of W.part) { ctx.globalAlpha = Math.max(0, q.t * 2); ctx.drawImage(brilho(q.cor.startsWith('#') ? q.cor : '#ffffff'), q.x - 8, q.y - 8, 16, 16); }
     ctx.globalAlpha = 1;
     // cobras (as menores por cima)
-    const vis = W.cobras.filter(c => { if (!c.vivo) return false; const m = 600 + compDe(c.massa); return c.x > x0 - m && c.x < x1 + m && c.y > y0 - m && c.y < y1 + m; }).sort((a, b) => b.massa - a.massa);
-    for (const c of vis) desenharCobra(c, x0, x1, y0, y1, alta);
+    // a margem precisa cobrir o corpo inteiro, não só a cabeça: numa cobra gigante
+    // (corpo = compDe(massa) unidades) a cabeça pode estar bem longe da tela enquanto
+    // o meio do corpo está bem no meio da câmera — com margem fixa de 600, esse trecho
+    // sumia (e piscava, conforme a cabeça entrava/saía da margem), e dava pra bater nele
+    // sem ver. Agora a margem cresce com o tamanho do corpo de cada cobra.
+    const vis = W.cobras.filter(c => {
+      if (!c.vivo) return false;
+      const m = 600 + compDe(c.massa);
+      return c.x > x0 - m && c.x < x1 + m && c.y > y0 - m && c.y < y1 + m;
+    }).sort((a, b) => b.massa - a.massa);
+    for (const c of vis) desenharCobra(c, x0, x1, y0, y1);
     // nomes
     ctx.font = '700 ' + Math.round(12 / z) + 'px Poppins,system-ui,sans-serif'; ctx.textAlign = 'center';
     for (const c of vis) {
@@ -8958,12 +8952,11 @@ window.Snake2 = (function () {
     hudCanvas();
   }
 
-  function desenharCobra(c, x0, x1, y0, y1, alta) {
+  function desenharCobra(c, x0, x1, y0, y1) {
     const sk = skinPor(c.skin), r = raioDe(c.massa), pts = c.pts, n = pts.length / 2;
-    const turbo = c.turbo && c.massa > 14;
     // segmentos um pouco mais espaçados (menos sprites desenhados por cobra, principalmente nas gigantes)
     const passo = Math.max(1, Math.round(r * 0.6 / SEG));
-    const corFixa = alta ? null : corPrincipal(sk);
+    const corFixa = corPrincipal(sk); // cobra lisa: 1 cor só, sem textura/camada/brilho
     // cobra de jogador de verdade (eu ou outra pessoa, nunca cobra da máquina) ganha um
     // contorno colorido, diferente por jogador, pra não confundir com outra cobra parecida
     const chaveJog = c.chave || c.remoto || (c.jogador ? (eu().key || 'anon') : '');
@@ -8974,11 +8967,10 @@ window.Snake2 = (function () {
       const x = pts[i * 2], y = pts[i * 2 + 1];
       if (x < x0 - r || x > x1 + r || y < y0 - r || y > y1 + r) continue;
       const k = 1 - (i / n) * 0.25;
-      const cor = corFixa || corGomo(sk, Math.floor(i / passo), Math.ceil(n / passo), W.t);
       const rr = r * k;
       // contorno desenhado só a cada 2 segmentos (ainda parece contínuo, custa metade)
-      if (corContorno && (passoContorno++ & 1) === 0) { const borda = sprite(corContorno, rr + 2.4, false); ctx.drawImage(borda, x - borda.width / 2, y - borda.height / 2); }
-      const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), rr, alta && (sk.neon || (turbo && c.jogador)));
+      if (corContorno && (passoContorno++ & 1) === 0) { const borda = sprite(corContorno, rr + 2.4); ctx.drawImage(borda, x - borda.width / 2, y - borda.height / 2); }
+      const img = sprite(corFixa, rr);
       const s = img.width / 2;
       ctx.drawImage(img, x - s, y - s);
     }
@@ -9132,7 +9124,7 @@ window.Snake2 = (function () {
     const pts = [];
     for (let i = 0; i < n; i++) { const t = previaT * 2 - i * 0.22; pts.push([w - 40 - i * 8.5, h / 2 + Math.sin(t) * 12]); }
     const salvoCtx = ctx; ctx = g;
-    for (let i = n - 1; i >= 0; i--) { const cor = corGomo(sk, i, n, previaT); const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), r * (1 - i / n * 0.25), sk.neon); g.drawImage(img, pts[i][0] - img.width / 2, pts[i][1] - img.height / 2); }
+    for (let i = n - 1; i >= 0; i--) { const cor = corGomo(sk, i, n, previaT); const img = sprite(cor, r * (1 - i / n * 0.25)); g.drawImage(img, pts[i][0] - img.width / 2, pts[i][1] - img.height / 2); }
     const cabeca = { x: pts[0][0], y: pts[0][1], ang: Math.atan2(pts[0][1] - pts[1][1], pts[0][0] - pts[1][0]), olhos: S.olhos };
     desenharOlhos(cabeca, r);
     ctx = salvoCtx;
@@ -9469,7 +9461,7 @@ window.Snake2 = (function () {
       }
     }
     function espelho() {
-      const N = NCOMIDA + 3000;
+      const N = NCOMIDA + FOLGA_COMIDA;
       return { espelho: true, t: 0, cobras: [], mapa: new Map(), fx: new Float32Array(N), fy: new Float32Array(N), fv: new Float32Array(N), fc: new Uint8Array(N), fon: new Uint8Array(N),
         nComida: 0, ativas: 0, livres: [], gradeC: new Map(), gradeCorpo: new Map(), part: [], eu: null, buf: [], meta: new Map() };
     }

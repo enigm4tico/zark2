@@ -438,7 +438,7 @@ body:not([data-tela=sn2]) #section-sn2{display:none}body[data-tela=sn2] .rk-seta
 </div></section><section id="section-sn2" class="panel prism sheen"><div class="panel-head"><h2><span class="sn2-logo" aria-hidden="true"></span>Snake <span class="brand-prism">2</span></h2><div class="head-right"><span class="badge prism" id="sn2-badge" title="Seu recorde">★ 0</span><button type="button" class="x-btn" title="Voltar" onclick="Snake2.fechar()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div><div class="sn2-body"><div id="sn2-toast"></div>
 <div id="sn2-menu" class="sn2-tela"><div class="sn2-hero"><canvas id="sn2-menu-bg"></canvas><div class="sn2-marca"><span>SNAKE</span><b>2</b><small>ARENA DE ENERGIA</small></div></div><label class="sn2-campo"><span>Nickname</span><input id="sn2-nick" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Seu nome na arena"></label><button type="button" class="sn2-btn verde" onclick="Snake2.jogar()">JOGAR</button><button type="button" class="sn2-btn azul" onclick="Snake2.salas()">SALA ONLINE · ATÉ 6</button><button type="button" class="sn2-btn" onclick="Snake2.skins()">PERSONALIZAR COBRA</button><button type="button" class="sn2-btn ghost" onclick="Snake2.config()">CONFIGURAÇÕES</button><div class="sn2-recorde">Recorde pessoal: <b id="sn2-recorde">0</b></div><p class="sn2-ajuda">O mouse guia a cobra · clique ou Espaço = turbo (gasta massa) · no celular, toque para guiar e use o botão TURBO. Coma energia, cresça e faça os outros baterem em você.</p></div>
 <div id="sn2-skins" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Personalizar cobra</b></div><canvas id="sn2-previa"></canvas><div class="sn2-tit">Skin</div><div id="sn2-skins-lista"></div><div class="sn2-tit">Olhos</div><div id="sn2-olhos-lista"></div></div>
-<div id="sn2-config" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Configurações</b></div><div class="sn2-cfg"><span>Som</span><button type="button" class="sn2-btn mini" id="sn2-cfg-som" onclick="Snake2.som()">Ligado</button></div><div class="sn2-cfg"><span>Gráficos</span><button type="button" class="sn2-btn mini" id="sn2-cfg-qual" onclick="Snake2.qualidade()">Alta</button></div><div class="sn2-cfg col"><span>Cobras da máquina</span><div id="sn2-cfg-bots"><button type="button" data-n="30" onclick="Snake2.bots(30)">30</button><button type="button" data-n="40" onclick="Snake2.bots(40)">40</button><button type="button" data-n="50" onclick="Snake2.bots(50)">50</button></div></div><p class="sn2-ajuda">Gráficos leves tiram o brilho neon, para aparelhos mais simples.</p></div>
+<div id="sn2-config" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Configurações</b></div><div class="sn2-cfg"><span>Som</span><button type="button" class="sn2-btn mini" id="sn2-cfg-som" onclick="Snake2.som()">Ligado</button></div></div>
 <div id="sn2-salas" class="sn2-tela hidden"><div class="sn2-sub"><button type="button" class="sn2-voltar" onclick="Snake2.menu()">‹ Voltar</button><b>Salas online</b></div><button type="button" class="sn2-btn verde" onclick="Snake2.criar()">＋ CRIAR SALA</button><form class="sn2-codigo" autocomplete="off" onsubmit="event.preventDefault();Snake2.entrar()"><input id="sn2-cod" maxlength="4" placeholder="CÓDIGO DA SALA" spellcheck="false" autocomplete="off"><button type="submit">Entrar</button></form><div class="sn2-tit">Salas abertas</div><div id="sn2-lista"></div><p class="sn2-ajuda">Até 6 pessoas na mesma arena, com as cobras da máquina completando.</p></div>
 <div id="sn2-sala" class="sn2-tela hidden"><div class="sn2-sala-top"><div><small>SALA</small><b id="sn2-sala-cod">----</b></div><span>Passe o código para os amigos</span><em id="sn2-sala-n">1/6</em></div><div id="sn2-membros"></div><div class="sn2-ajuda" id="sn2-sala-info"></div><div class="sn2-acoes"><button type="button" class="sn2-btn ghost" onclick="Snake2.sairSala()">Sair da sala</button><button type="button" class="sn2-btn verde hidden" id="sn2-iniciar" onclick="Snake2.iniciarOnline()">INICIAR ▶</button></div></div>
 <div id="sn2-jogo" class="sn2-tela hidden"><div id="sn2-palco"><canvas id="sn2-canvas"></canvas><button type="button" id="sn2-turbo">TURBO</button><div id="sn2-fim" class="hidden"><div class="sn2-fim-card"><small>FIM DE JOGO</small><b id="sn2-fim-nick"></b><div class="sn2-fim-pts"><span id="sn2-fim-pts">0</span><small>pontos</small></div><div id="sn2-fim-novo" class="hidden">NOVO RECORDE!</div><div class="sn2-fim-grid"><div><b id="sn2-fim-comp">0</b><small>maior comprimento</small></div><div><b id="sn2-fim-tempo">0:00</b><small>sobreviveu</small></div><div><b id="sn2-fim-abates">0</b><small>eliminados</small></div><div><b id="sn2-fim-recorde">0</b><small>recorde</small></div></div><button type="button" class="sn2-btn verde" id="sn2-fim-b1" onclick="Snake2.deNovo()">JOGAR NOVAMENTE</button><button type="button" class="sn2-btn ghost" id="sn2-fim-b2" onclick="Snake2.sairDoJogo()">VOLTAR AO MENU</button></div></div></div></div>
@@ -8526,12 +8526,19 @@ window.Snake2 = (function () {
     if (sk.metal) return sk.cores[[0, 1, 0, 2][i % 4]];
     const c = sk.cores; return c[Math.floor(i / 2) % c.length];
   }
+  function corPrincipal(sk) {
+    if (sk.grad) return sk.grad[0];
+    if (sk.cores) return sk.cores[0];
+    return '#4caf50';
+  }
 
   /* ======================= Configurações e salvamento ======================= */
   function chaveSave() { return 'snake2.v1.' + (eu().key || 'anon'); }
-  let S = { nick: '', skin: 'verde', olhos: 'normal', som: true, bots: 40, qualidade: 'alta', recorde: 0 };
+  let S = { nick: '', skin: 'verde', olhos: 'normal', som: true, bots: 50, qualidade: 'leve', recorde: 0 };
   function carregarSave() {
     try { S = Object.assign(S, JSON.parse(localStorage.getItem(chaveSave()) || '{}')); } catch (e) { }
+    // gráficos e cobras da máquina são padronizados pra todo mundo, não é mais escolha do jogador
+    S.qualidade = 'leve'; S.bots = 50;
     if (!S.nick) S.nick = eu().nome || 'Você';
     const r = meuRk(); if (r && r.melhor > S.recorde) S.recorde = r.melhor;
   }
@@ -8935,12 +8942,13 @@ window.Snake2 = (function () {
     const sk = skinPor(c.skin), r = raioDe(c.massa), pts = c.pts, n = pts.length / 2;
     const turbo = c.turbo && c.massa > 14;
     const passo = Math.max(1, Math.round(r * 0.45 / SEG));
+    const corFixa = alta ? null : corPrincipal(sk);
     // do rabo para a cabeça
     for (let i = n - 1; i >= 0; i -= passo) {
       const x = pts[i * 2], y = pts[i * 2 + 1];
       if (x < x0 - r || x > x1 + r || y < y0 - r || y > y1 + r) continue;
       const k = 1 - (i / n) * 0.25;
-      const cor = corGomo(sk, Math.floor(i / passo), Math.ceil(n / passo), W.t);
+      const cor = corFixa || corGomo(sk, Math.floor(i / passo), Math.ceil(n / passo), W.t);
       const rr = r * k;
       const img = sprite(cor.startsWith('#') ? cor : corHsl(cor), rr, alta && (sk.neon || (turbo && c.jogador)));
       const s = img.width / 2;
@@ -9612,8 +9620,6 @@ window.Snake2 = (function () {
   }
   function montarConfig() {
     $('sn2-cfg-som').textContent = S.som ? 'Ligado' : 'Desligado';
-    $('sn2-cfg-qual').textContent = S.qualidade === 'alta' ? 'Alta' : 'Leve';
-    document.querySelectorAll('#sn2-cfg-bots button').forEach(b => b.classList.toggle('on', +b.dataset.n === S.bots));
   }
 
   /* ---------- entrada ---------- */
@@ -9689,8 +9695,6 @@ window.Snake2 = (function () {
     sairDoJogo() { if (Online.naSala()) { if (Online.ehHost()) Online.encerrar(); else { Online.sairSala(); mostrar('salas'); } } else { W = null; mostrar('menu'); } },
     skins() { mostrar('skins'); }, config() { mostrar('config'); },
     som() { S.som = !S.som; salvar(); montarConfig(); },
-    qualidade() { S.qualidade = S.qualidade === 'alta' ? 'leve' : 'alta'; salvar(); montarConfig(); },
-    bots(n) { S.bots = n; salvar(); montarConfig(); },
     chip() { const m = meuRk(); return m && m.melhor ? fmt(m.melhor) : ''; },
     _teste: { mundo: () => W, passoMundo, novoMundo, ENT, S: () => S, raioDe, compDe, online: () => Online._on },
   };

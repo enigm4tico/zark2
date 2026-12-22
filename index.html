@@ -7268,7 +7268,7 @@ window.RavExtra = (function () {
     if (window[nome]) return Promise.resolve(window[nome]);
     if (scripts[arq]) return scripts[arq];
     return (scripts[arq] = new Promise((ok, falha) => {
-      const s = document.createElement('script'); s.src = arq + '?v=20261222a'; s.async = true;
+      const s = document.createElement('script'); s.src = arq + '?v=20261222b'; s.async = true;
       s.onload = () => window[nome] ? ok(window[nome]) : falha(new Error(arq));
       s.onerror = () => { scripts[arq] = null; falha(new Error(arq)); };
       document.head.appendChild(s);

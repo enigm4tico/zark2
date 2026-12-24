@@ -8915,7 +8915,7 @@ window.TopFas = (function () {
       $('rank-badge').textContent = NIVEIS.length;
       el.innerHTML = NIVEIS.slice().reverse().map(l => `<div class="fas-niv">${estrela(l.n)}<div><b style="color:${l.cor}">${l.nome}</b><small>Nível ${String(l.n).padStart(2, '0')}</small></div><span class="xp">${fmt(l.xp)} XP</span></div>`).join('')
         + `<div class="fas-niv">${estrela(0)}<div><b>Fã Iniciante</b><small>Menos de 100 XP</small></div></div>`
-        + `<div class="fas-info"><b>Como ganhar XP:</b> cada conversa válida na sala do xat vale <b>5 XP</b>, mais <b>1 XP a cada 5 letras</b> (até 25 XP por mensagem). Smilies, GIFs, risadas e a 3ª mensagem seguida não pontuam.</div>`;
+        + `<div class="fas-info"><b>Como ganhar XP:</b> cada conversa válida na sala do xat vale <b>5 XP</b>, mais <b>1 XP a cada 5 letras</b> (até 25 XP por mensagem). Smilies, GIFs, risadas e a 3ª mensagem seguida não pontuam.<br>⏰ Vale das <b>8h à meia-noite</b> (horário de Brasília; quem é de Portugal, no horário de Lisboa).</div>`;
       foot.innerHTML = '<span>As estrelas são para sempre!</span><span class="rk-score">⭐</span>';
       return;
     }
